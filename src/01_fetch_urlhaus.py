@@ -5,14 +5,25 @@ Thay thế cho nguồn CTA trong bài báo gốc.
 Yêu cầu: điền URLHAUS_AUTH_KEY bên dưới (lấy từ auth.abuse.ch -> API Key)
 Docs chính thức: https://urlhaus-api.abuse.ch/
 """
+import sys
+if sys.platform == "win32":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+
 import requests
 import pandas as pd
 import json
 import time
 import os
+from dotenv import load_dotenv
 
-URLHAUS_AUTH_KEY = "DÁN_AUTH_KEY_CỦA_BẠN_VÀO_ĐÂY"
-OUT_PATH = "../data/urlhaus_recent.json"
+load_dotenv()  # đọc file .env ở thư mục cha (dt087/.env)
+
+URLHAUS_AUTH_KEY = os.getenv("URLHAUS_AUTH_KEY")
+# Mỗi lần chạy lưu 1 file riêng theo mốc thời gian -> không ghi đè lần trước,
+# script 2 sẽ tự gộp tất cả file trong thư mục snapshots lại.
+SNAPSHOT_DIR = "../data/urlhaus_snapshots"
+OUT_PATH = None  # gán động trong __main__
 
 def fetch_recent_urls(limit=1000):
     """
@@ -32,20 +43,24 @@ def fetch_recent_urls(limit=1000):
     return data
 
 if __name__ == "__main__":
-    if "DÁN_AUTH_KEY" in URLHAUS_AUTH_KEY:
-        print("⚠️  Hãy điền URLHAUS_AUTH_KEY trước khi chạy!")
+    if not URLHAUS_AUTH_KEY:
+        print("⚠️  Không tìm thấy URLHAUS_AUTH_KEY.")
+        print("   Hãy tạo file .env (copy từ .env.example) và điền key vào.")
         exit(1)
 
     print("Đang lấy dữ liệu URLhaus...")
     data = fetch_recent_urls()
 
-    os.makedirs("../data", exist_ok=True)
-    with open(OUT_PATH, "w") as f:
+    os.makedirs(SNAPSHOT_DIR, exist_ok=True)
+    timestamp = time.strftime("%Y%m%d_%H%M%S")
+    out_path = f"{SNAPSHOT_DIR}/snapshot_{timestamp}.json"
+    with open(out_path, "w") as f:
         json.dump(data, f, indent=2)
 
-    # In nhanh số lượng URL lấy được
     urls = data.get("urls", [])
-    print(f"✅ Lấy được {len(urls)} URL. Đã lưu vào {OUT_PATH}")
-    if urls:
-        print("Ví dụ 1 record:")
-        print(json.dumps(urls[0], indent=2))
+    print(f"✅ Lấy được {len(urls)} URL. Đã lưu vào {out_path}")
+
+    n_snapshots = len(os.listdir(SNAPSHOT_DIR))
+    print(f"📦 Hiện có {n_snapshots} snapshot trong {SNAPSHOT_DIR}")
+    print(f"   Chạy lại script này định kỳ (mỗi vài giờ/ngày) để tăng dữ liệu")
+    print(f"   trước khi chạy script 2 (script 2 sẽ tự gộp tất cả snapshot).")

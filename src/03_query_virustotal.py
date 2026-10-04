@@ -10,13 +10,21 @@ không bị mất dữ liệu hay query trùng.
 Chạy: python3 03_query_virustotal.py
 Chạy lại ngày hôm sau: script tự biết domain nào đã xong, tiếp tục phần còn lại.
 """
+import sys
+if sys.platform == "win32":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+
 import requests
 import pandas as pd
 import time
 import json
 import os
+from dotenv import load_dotenv
 
-VT_API_KEY = "DÁN_VT_API_KEY_CỦA_BẠN_VÀO_ĐÂY"
+load_dotenv()  # đọc file .env ở thư mục cha (dt087/.env)
+
+VT_API_KEY = os.getenv("VT_API_KEY")
 IN_CSV = "../output/candidates_for_vt.csv"
 PROGRESS_JSON = "../output/vt_progress.json"
 OUT_CSV = "../output/vt_results.csv"
@@ -61,8 +69,9 @@ def query_vt_domain(domain: str) -> dict:
 
 
 if __name__ == "__main__":
-    if "DÁN_VT_API_KEY" in VT_API_KEY:
-        print("⚠️  Hãy điền VT_API_KEY trước khi chạy!")
+    if not VT_API_KEY:
+        print("⚠️  Không tìm thấy VT_API_KEY.")
+        print("   Hãy tạo file .env (copy từ .env.example) và điền key vào.")
         exit(1)
 
     candidates = pd.read_csv(IN_CSV)
