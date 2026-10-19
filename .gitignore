@@ -1,6 +1,18 @@
+# bí mật
 .env
-*.pdf
+*.env
+# dữ liệu gốc và cache (tải lại theo README)
+data/urlhaus_snapshots/
+data/urlhaus_raw/
+data/geo/*.csv
+data/tranco*/
+output/
+# môi trường
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+dist/
 
-/output
-/data
-
+TaiLieu/
