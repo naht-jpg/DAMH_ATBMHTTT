@@ -41,7 +41,7 @@ _V2_EXTRA = {
         "cprapid.com", "webstarterz.com"],
     "Chia sẻ tệp": ["opendrive.com"],
     "DNS động / tunnel": ["eu.cc", "us.kg", "qzz.io", "work.gd", "mypi.co", "publicvm.com"],
-    "Công cụ dành cho nhà phát triển / truy cập từ xa": ["screenconnect.com", "webhook.site", "oast.live"],
+    "Công cụ lập trình / truy cập từ xa": ["screenconnect.com", "webhook.site", "oast.live"],
 }
 
 RULES_V2 = {k: list(v) for k, v in RULES_V1.items()}

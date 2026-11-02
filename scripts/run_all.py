@@ -22,7 +22,7 @@ matplotlib.use("Agg")
 from dt087.config import load_config  # noqa: E402
 from dt087.pipeline import Pipeline  # noqa: E402
 
-STAGES = ["ingest", "tranco_vt", "baseline_rq", "temporal", "graph", "geo", "model", "report"]
+STAGES = ["ingest", "tranco_vt", "baseline_rq", "paper_compare", "temporal", "graph", "geo", "model", "report"]
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

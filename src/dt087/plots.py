@@ -20,18 +20,18 @@ def overview(rq1, dt, sens, threshold, path):
     bars = axes[0].bar(["% số eSLD", "% số báo cáo", "% số URL"], vals, color=C_AB)
     for b, v in zip(bars, vals):
         axes[0].text(b.get_x() + b.get_width() / 2, v + 0.8, f"{v:.1f}%", ha="center")
-    axes[0].set_ylim(0, max(vals) * 1.25 + 1); axes[0].set_title("RQ1: phần của nhóm bị lạm dụng")
+    axes[0].set_ylim(0, max(vals) * 1.25 + 1); axes[0].set_title("RQ1: tỷ trọng của nhóm bị lạm dụng")
     for frame, name, col in [(dt[dt["nhom"] == "bi_lam_dung"], "Bị lạm dụng", C_AB), (dt, "Tất cả tên miền", C_OT)]:
         x = np.sort(frame["period_days"].dropna().to_numpy())
         if len(x):
             axes[1].step(x, np.arange(1, len(x) + 1) / len(x), where="post", label=f"{name} (n={len(x)})", color=col, lw=2)
-    axes[1].set_xlabel("Thời gian báo cáo (ngày)"); axes[1].set_ylabel("CDF"); axes[1].set_title("RQ2: thời gian báo cáo")
+    axes[1].set_xlabel("Thời gian báo cáo (ngày)"); axes[1].set_ylabel("CDF"); axes[1].set_title("RQ2: khoảng thời gian tên miền bị báo cáo")
     axes[1].legend()
     axes[2].bar([f"< {t}" for t in sens["nguong_VT_duoi"]], sens["so_eSLD_bi_lam_dung"],
                 color=[C_AB if t == threshold else C_OT for t in sens["nguong_VT_duoi"]])
     for i, v in enumerate(sens["so_eSLD_bi_lam_dung"]):
         axes[2].text(i, v + 0.3, str(v), ha="center")
-    axes[2].set_title("Độ nhạy ngưỡng VirusTotal (cam = ngưỡng bài báo)")
+    axes[2].set_title("Số dịch vụ bị lạm dụng theo ngưỡng VirusTotal (cột cam: ngưỡng của bài báo)")
     fig.tight_layout(); fig.savefig(path, dpi=200)
     return fig
 
@@ -55,8 +55,8 @@ def survival(curves, counts, path):
     fig, ax = plt.subplots(figsize=(9, 4.5))
     for g, (t, s) in curves.items():
         ax.step(t, 100 * s, where="post", label=f"{NAMES[g][0]} (n={counts.get(g, 0)})", color=NAMES[g][1], lw=2)
-    ax.set_xlabel("Số ngày kể từ khi được báo cáo"); ax.set_ylabel("% URL còn sống (Kaplan–Meier)")
-    ax.set_title("RQ4: thời gian sống của URL độc hại (last_online của URLhaus)"); ax.legend()
+    ax.set_xlabel("Số ngày kể từ khi được báo cáo"); ax.set_ylabel("% URL còn hoạt động (Kaplan–Meier)")
+    ax.set_title("RQ4: thời gian tồn tại của URL độc hại (last_online của URLhaus)"); ax.legend()
     fig.tight_layout(); fig.savefig(path, dpi=200)
     return fig
 
@@ -78,7 +78,7 @@ def model_comparison(raw: pd.DataFrame, scheme: str, path):
         ax.plot([], [], color=colors[i % len(colors)], lw=8, label=MODEL_NAMES.get(m, m))
     ax.set_xticks(range(3)); ax.set_xticklabels(["Precision", "Recall", "F1"]); ax.set_ylim(0, 1.08)
     n = r.groupby("model").size().iloc[0] if len(r) else 0
-    ax.set_title(f"So sánh trên {n} lần đánh giá ({'chia theo nhóm' if scheme == 'group' else 'chia phân tầng'}); số = trung bình")
+    ax.set_title(f"Precision, recall và F1 qua {n} lần đánh giá ({'chia theo nhóm' if scheme == 'group' else 'chia phân tầng'}); số ghi trên hộp là trung bình")
     ax.legend(loc="lower right", fontsize=9)
     fig.tight_layout(); fig.savefig(path, dpi=200)
     return fig
@@ -87,7 +87,7 @@ def model_comparison(raw: pd.DataFrame, scheme: str, path):
 def coef_plot(coef: pd.Series, path):
     fig, ax = plt.subplots(figsize=(8, 4.5))
     ax.barh(coef.index, coef.values, color=[C_AB if v > 0 else C_OT for v in coef.values])
-    ax.set_title("Hệ số hồi quy logistic (đã chuẩn hóa; dương = nghiêng về dịch vụ hợp pháp bị lạm dụng)")
+    ax.set_title("Hệ số hồi quy logistic (đặc trưng đã chuẩn hóa)\nHệ số dương: nghiêng về dịch vụ hợp pháp bị lạm dụng")
     fig.tight_layout(); fig.savefig(path, dpi=200)
     return fig
 
@@ -129,6 +129,6 @@ def model_bars(summ, scheme, path, models=("baseline", "logreg")):
     ax.set_xticks(x); ax.set_xticklabels(["Precision", "Recall", "F1"]); ax.set_ylim(0, 1.1)
     ax.set_title("Trung bình 100 lần đánh giá (chia theo nhóm)" if scheme == "group" else "Trung bình (chia phân tầng)",
                  fontsize=11)
-    ax.legend(loc="lower right", fontsize=9)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=2, fontsize=9, frameon=False)
     fig.tight_layout(); fig.savefig(path, dpi=200, bbox_inches="tight")
     return fig

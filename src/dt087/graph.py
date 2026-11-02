@@ -16,7 +16,7 @@ GENERIC_TAGS = {"exe", "elf", "dll", "32-bit", "64-bit", "zip", "rar", "7z", "sh
 
 CAT_COLORS = {"Cloud / CDN / lưu trữ đối tượng": "#1F4FD8", "Chia sẻ tệp": "#E8590C", "Kho mã nguồn": "#2B8A3E",
               "DNS động / tunnel": "#9C36B5", "Hosting web / tạo website": "#C2255C", "Rút gọn URL": "#0B7285",
-              "Nhắn tin / mạng xã hội": "#B08900", "Công cụ dành cho nhà phát triển / truy cập từ xa": "#00A3D9",
+              "Nhắn tin / mạng xã hội": "#B08900", "Công cụ lập trình / truy cập từ xa": "#00A3D9",
               OTHER: "#868E96"}
 FAM_COLOR = "#CED4DA"
 

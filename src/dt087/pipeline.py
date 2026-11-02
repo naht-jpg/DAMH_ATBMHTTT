@@ -110,6 +110,32 @@ class Pipeline:
                           f"{rq1['abused_share_reports_%']}% số báo cáo")
         return self
 
+    def paper_compare(self):
+        from . import paper_compare as pc
+        with self.run.stage("paper_compare"):
+            dt, du, out = self.R["dt"], self.R["dom_urls"], self.run
+            sub = pc.subdomain_counts(du)
+            t2, t3 = pc.table2_top_reports(dt), pc.table3_top_subdomains(dt, sub)
+            comp, ov = pc.share_comparison(dt, sub), pc.overlap_table2(dt)
+            prob, cnt = pc.heatmap_abuse_prob(dt)
+            wk = pc.weekly_top(du, self.R["abused"])
+            out.save_csv(t2, "03_baseline/paper_table2_top_reports.csv")
+            out.save_csv(t3, "03_baseline/paper_table3_top_subdomains.csv")
+            out.save_csv(comp, "03_baseline/paper_share_comparison.csv")
+            out.save_csv(ov, "03_baseline/paper_table2_overlap.csv")
+            out.save_csv(prob.round(1), "03_baseline/paper_fig4_abuse_prob.csv", index=True)
+            self._fig(pc.plot_table2(t2, out.path("figures/paper_table2_top_reports.png")))
+            self._fig(pc.plot_table3(t3, out.path("figures/paper_table3_top_subdomains.png")))
+            self._fig(pc.plot_shares(comp, out.path("figures/paper_share_comparison.png")))
+            self._fig(pc.plot_cdf_period(dt, out.path("figures/paper_fig3_cdf_period.png")))
+            self._fig(pc.plot_heatmap(prob, cnt, out.path("figures/paper_fig4_heatmap.png")))
+            if len(wk):
+                out.save_csv(wk, "03_baseline/paper_fig2_weekly_top.csv", index=True)
+                self._fig(pc.plot_weekly(wk, out.path("figures/paper_fig2_weekly_top.png")))
+            self.R.update(paper_t2=t2, paper_t3=t3, paper_comp=comp, paper_overlap=ov, paper_prob=prob,
+                          paper_weekly=wk)
+        return self
+    
     # ------------------------------------------------------------ phân tích thời gian
     def temporal(self):
         with self.run.stage("temporal"):
@@ -303,4 +329,4 @@ class Pipeline:
         return self
 
     def run_all(self):
-        return self.ingest().tranco_vt().baseline_rq().temporal().graph().geo().model().report()
+        return self.ingest().tranco_vt().baseline_rq().paper_compare().temporal().graph().geo().model().report()
