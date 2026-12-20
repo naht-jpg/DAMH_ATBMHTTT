@@ -1,7 +1,7 @@
 """Đóng gói bài nộp (Bước 8): mã nguồn, tài liệu, notebook, nhãn và KẾT QUẢ của một lần chạy, không kèm bí mật
 hay dữ liệu gốc URLhaus/VirusTotal.
 
-    python scripts/package_submission.py                 # lấy lần chạy mới nhất
+    python scripts/package_submission.py                 # lần chạy chính thức (OFFICIAL_RUN), không có thì mới nhất
     python scripts/package_submission.py --run 20261020_101500
 """
 import argparse
@@ -12,7 +12,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INCLUDE = ["README.md", "config.yaml", ".env.example", ".gitignore", "requirements.txt", "requirements-lock.txt",
-           "pytest.ini", "src", "scripts", "tests", "docs", "notebooks", "data/labels"]
+           "pytest.ini", "src", "scripts", "tests", "notebooks", "data/labels",
+           "TaiLieu/DT087_Bao_cao_cuoi_ky.docx", "TaiLieu/DT087_BCCK.pptx", "TaiLieu/docs"]
+OFFICIAL_RUN = "20261204_224509_full90"      # lần chạy dùng cho báo cáo và slide cuối kỳ
 EXCLUDE_NAMES = {".env", "__pycache__", ".ipynb_checkpoints", ".pytest_cache"}
 EXCLUDE_IN_RUN = {"vt_cache.json"}
 
@@ -24,7 +26,8 @@ if __name__ == "__main__":
     if subprocess.run([sys.executable, str(ROOT / "scripts" / "check_secrets.py")]).returncode:
         sys.exit("Dừng: còn bí mật trong thư mục dự án.")
     runs = sorted((ROOT / "output" / "runs").glob("*"))
-    run = (ROOT / "output" / "runs" / a.run) if a.run else (runs[-1] if runs else None)
+    official = ROOT / "output" / "runs" / OFFICIAL_RUN
+    run = (ROOT / "output" / "runs" / a.run) if a.run else (official if official.exists() else (runs[-1] if runs else None))
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     n = 0

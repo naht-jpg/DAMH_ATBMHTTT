@@ -9,6 +9,7 @@ project: DT087
 paths:
   snapshots_dir: data/urlhaus_snapshots      # snapshot JSON (định dạng cũ, giữ nguyên để dùng lại)
   raw_csv_dir: data/urlhaus_raw              # file CSV gốc tải về (bất biến, có checksum)
+  full_dump_dir: data/urlhaus_full           # full dump của URLhaus (cuối kỳ): mọi file .csv/.txt bên trong
   tranco_csv: data/tranco_Q2K34-1m.csv/top-1m.csv
   tranco_list_id: Q2K34                      # ID cố định của danh sách Tranco (tranco-list.eu)
   vt_cache: output/cache/vt_cache.json       # cache VirusTotal hợp nhất
@@ -21,16 +22,25 @@ paths:
   geo_db: data/geo/dbip-country-lite-2026-10.csv     # tùy chọn: DB-IP Country Lite (CC BY 4.0)
   runs_dir: output/runs
 
+data:
+  # midterm: 26 snapshot 30 ngày (02/09–02/10/2026), giữ nguyên số liệu giữa kỳ
+  # full90 : full dump của URLhaus, chỉ giữ URL thêm trong window_days ngày trước thời điểm xuất file
+  mode: full90
+  window_days: 90
+
 flags:                                       # chỉ bật khi thật sự muốn gọi API
   fetch_urlhaus: false
   query_vt: false
 
 analysis:
-  abuse_threshold: 4                         # luật bài báo: trong Tranco và VirusTotal < 4 phát hiện
+  abuse_threshold: 4                         # bài báo: trong Tranco và VirusTotal < 4 phát hiện
   sensitivity: [1, 2, 4, 6, 10]
   bootstrap_seeds: [0, 1, 2]
   n_boot: 2000
   trim_partial_days: true                    # bỏ ngày đầu/cuối không đủ 24 giờ khi tính xu hướng
+
+  # Kiểm tra độ vững: các chỉ số tính lại khi bỏ đợt lạm dụng lớn nhất (tên miền / người báo cáo chiếm áp đảo)
+  campaign_eslds: [githubusercontent.com, github.com]
 
 graph:
   max_families: 30
@@ -51,5 +61,7 @@ model:
   cv_seed: 42
   group_similarity: 0.80                     # tên miền giống nhau >= 80% xếp chung nhóm (chống rò rỉ)
   min_precision: 0.90                        # tiêu chí thành công: precision tối thiểu
-  holdout_size: 40
+  holdout_size: 60
   holdout_seed: 2026
+  # Holdout theo thời gian (chế độ full90): chỉ tên miền xuất hiện lần đầu SAU khi kết thúc dữ liệu giữa kỳ
+  holdout_new_since: "2026-10-02 16:14:00"

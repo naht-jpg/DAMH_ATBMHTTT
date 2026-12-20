@@ -15,4 +15,6 @@ __pycache__/
 .pytest_cache/
 dist/
 
-TaiLieu/
+# tài liệu nộp riêng (báo cáo, slide); chỉ đưa tài liệu giữa kỳ dạng markdown lên repo
+TaiLieu/*
+!TaiLieu/docs/

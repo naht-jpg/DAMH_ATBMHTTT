@@ -1,0 +1,6 @@
+﻿Giả thuyết,Kết quả,Kết luận
+GT1,"7,91% eSLD chiếm 96,05% số báo cáo; bỏ GitHub còn 36,3% (bài báo: 33,1%)",Ủng hộ
+GT2,"Số báo cáo trung vị 2 so với 1 (p = 1,5·10⁻⁶); thời gian báo cáo khác biệt nhưng trung vị đều 0 ngày",Ủng hộ một phần
+GT3,"Kho mã nguồn chiếm 94,5% số báo cáo; cloud/CDN là loại có nhiều eSLD nhất (24)",Ủng hộ
+GT4,"Còn online 87,9% so với 4,4%, nhưng bỏ GitHub chỉ còn 3,9% so với 4,4%",Không vững (do một chiến dịch)
+GT5,"CV: F1 +0,109 (p = 0,011), precision 0,963; test theo thời gian: 0,862 so với 0,857","Ủng hộ trên CV, ngang trên holdout"

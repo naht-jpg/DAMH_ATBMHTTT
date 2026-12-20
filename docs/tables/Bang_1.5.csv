@@ -1,0 +1,7 @@
+﻿Dạng rò rỉ / sai lầm,Biểu hiện trong bài toán DT087,Cách xử lý trong đồ án
+Mẫu gần trùng giữa huấn luyện và kiểm tra,"Tên miền cùng tên khác đuôi, typosquat","Gộp nhóm theo độ giống ≥ 0,8; StratifiedGroupKFold"
+Dữ liệu tương lai lọt vào huấn luyện,Huấn luyện bằng tên miền xuất hiện sau tên miền kiểm tra,Tập test chỉ gồm tên miền xuất hiện sau 02/10/2026
+Chọn mô hình theo tập kiểm tra,"Thử nhiều mô hình, giữ mô hình thắng trên test",Mô hình chính và ngưỡng chọn trước; test chỉ chấm một lần
+Nhãn suy ra từ đặc trưng,Gán nhãn dựa vào hạng Tranco hoặc số phát hiện VT,Nhãn dựa vào bản chất dịch vụ qua tra cứu công khai
+So sánh không công bằng,"Tinh chỉnh mô hình của mình, để mô hình đối chứng mặc định","Mọi mô hình dùng tham số đặt trước, cùng các phần chia"
+Chỉ báo cáo một con số,"Một lần chia, không có sai số","100 lần đánh giá, khoảng tin cậy, kiểm định thống kê"

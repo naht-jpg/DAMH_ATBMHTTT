@@ -1,0 +1,5 @@
+﻿Nhóm,Đặc trưng,Ý nghĩa
+VirusTotal,"det, reputation",Số engine báo độc hại; điểm uy tín cộng đồng
+Độ phổ biến,"in_tranco, log_tranco, log_pop, n_pop_ranks",Có trong Tranco; log10 hạng Tranco; log10 hạng tốt nhất trên các bảng xếp hạng VT; số bảng xếp hạng có mặt
+Tuổi tên miền,"age_years, age_missing",Số năm từ ngày đăng ký; thiếu ngày đăng ký
+Cấu trúc URLhaus,"log_fqdn, log_reports, n_families, reporters",Số tên miền con; số báo cáo; số họ mã độc; số người báo cáo

@@ -65,3 +65,26 @@ def test_no_data_raises(cfg):
             p.unlink()
     with pytest.raises(FileNotFoundError):
         ingest.load_urls(cfg)
+
+
+def test_full90_keeps_only_window(tmp_path):
+    """Chế độ full90: chỉ giữ URL thêm trong cửa sổ ngày trước thời điểm xuất file; bỏ phần cũ (chỉ gồm URL còn online)."""
+    import yaml
+    from dt087.config import load_config
+    from dt087.ingest import load_urls, quality_report
+    d = tmp_path / "data" / "urlhaus_full" / "full.csv"
+    d.mkdir(parents=True)
+    head = ("################\n# abuse.ch URLhaus Database Dump (CSV)\n# Last updated: 2026-12-01 05:00:00 (UTC)\n#\n"
+            "# id,dateadded,url,url_status,last_online,threat,tags,urlhaus_link,reporter\n")
+    rows = ['"1","2026-11-30 10:00:00","http://a.example.org/x","online","2026-11-30 10:00:00","malware_download","t","l","r1"',
+            '"2","2026-09-05 10:00:00","http://b.example.org/y","offline","","malware_download","t","l","r2"',
+            '"3","2026-08-01 10:00:00","http://c.example.org/z","online","2026-11-30 10:00:00","malware_download","t","l","r3"']
+    (d / "csv.txt").write_text(head + "\n".join(rows) + "\n", encoding="utf-8")
+    cfg = {"paths": {"full_dump_dir": "data/urlhaus_full", "snapshots_dir": "s", "raw_csv_dir": "r"},
+           "data": {"mode": "full90", "window_days": 90}}
+    (tmp_path / "config.yaml").write_text(yaml.safe_dump(cfg), encoding="utf-8")
+    urls, pf = load_urls(load_config(tmp_path / "config.yaml"))
+    assert sorted(urls["url"]) == ["http://a.example.org/x", "http://b.example.org/y"]
+    q = quality_report(urls, pf)
+    assert q["data_mode"] == "full90" and q["files"][0]["rows_older_dropped"] == 1
+    assert q["files"][0]["older_online_share_pct"] == 100.0

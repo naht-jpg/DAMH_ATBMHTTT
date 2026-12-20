@@ -1,0 +1,7 @@
+﻿Bước,Thời gian (giây),Ghi chú
+"Thu thập, làm sạch, loại trùng (172.022 URL)","9,4",RAM tăng 277 MB
+Tra Tranco và VirusTotal (từ cache),"2,2",Lần tra mới: tối đa 500 eSLD/ngày
+"Phân tích baseline, so sánh bài báo, xu hướng, đồ thị, địa lý","45,7",
+Kiểm định chéo: 2 cách chia × 100 lần × 4 phương pháp,"325,9","Bước tốn nhất, dùng đa luồng"
+"Ablation, phân tích lỗi, đánh giá holdout","78,5",
+Tổng,"462,7 (≈ 7,7 phút)","Bộ nhớ đỉnh ≈ 0,58 GB"

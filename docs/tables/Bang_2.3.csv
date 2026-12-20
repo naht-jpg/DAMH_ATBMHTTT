@@ -1,0 +1,6 @@
+﻿Trường hợp,Nhãn,Dấu hiệu khi tra cứu,Ví dụ
+Dịch vụ lớn có người dùng hợp pháp,1,"Trang chủ, tài liệu chính thức, công ty sở hữu rõ ràng","github.com, aliyuncs.com, dropbox.com"
+"Dịch vụ nhỏ: tunnel, chia sẻ tệp, DNS động",1,"Có trang giới thiệu dịch vụ công khai, cho người dùng tự đăng tải nội dung","bore.pub, file.garden, filebin.net"
+Website hợp pháp bị xâm nhập,1,Website doanh nghiệp hoặc cá nhân có lịch sử dài; URL độc nằm trong thư mục lạ,"ascomsecurity.com.au, fitbodnz.com"
+Tên miền do kẻ tấn công lập,0,"Tên vô nghĩa hoặc giả mạo thương hiệu, đăng ký gần đây, không có nội dung hợp pháp","img-codes-cloude[.]info, update-acrobatdc[.]shop"
+Không xác định được,trống,Không đủ bằng chứng cho cả hai phía,-

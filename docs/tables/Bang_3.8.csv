@@ -1,0 +1,8 @@
+﻿Tên miền,Nhãn,Luật gốc,Logreg,Ghi chú
+ascomsecurity.com.au,1,0,0,Website doanh nghiệp có vẻ bị xâm nhập - cả hai sai
+fitbodnz.com,1,0,0,Website doanh nghiệp có vẻ bị xâm nhập - cả hai sai
+hanasrmt.ca,1,0,0,Website doanh nghiệp có vẻ bị xâm nhập - cả hai sai
+"bore.pub, dosyaupload.com, file.garden, filebin.net",1,0,1,Dịch vụ tunnel/chia sẻ tệp ngoài ngưỡng - chỉ luật gốc sai
+c1s[.]su,0,0,1,Nhãn mức tin cậy trung bình - chỉ logreg sai
+"darkside[.]cy, devruntime[.]cy",0,0,1,Nhãn mức trung bình; hai tên miền nằm trong Tranco
+"for-what-u-check-it-bro[.]lol, img-codes-cloude[.]info",0,0,1,Nhãn mức cao - chỉ logreg sai

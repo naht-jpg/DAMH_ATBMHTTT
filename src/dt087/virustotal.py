@@ -86,8 +86,10 @@ class VTCache:
         if not key:
             raise RuntimeError("Thiếu VT_API_KEY trong file .env")
         vcfg = cfg["virustotal"]
-        todo = [e for e in eslds if not self.has_full(e)][: int(vcfg["daily_limit"])]
-        run.log.info(f"VirusTotal: đã có {len(eslds) - len(todo)}, cần tra {len(todo)} tên miền")
+        missing = [e for e in eslds if not self.has_full(e)]
+        todo = missing[: int(vcfg["daily_limit"])]
+        run.log.info(f"VirusTotal: đã có {len(eslds) - len(missing)}/{len(eslds)} tên miền, còn thiếu {len(missing)}, "
+                     f"lần này tra {len(todo)}")
         calls = 0
         for i, e in enumerate(todo, 1):
             try:

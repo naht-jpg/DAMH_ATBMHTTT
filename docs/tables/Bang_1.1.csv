@@ -1,0 +1,17 @@
+﻿Năm,Công trình,Hướng,Cách làm chính,Hạn chế đối với bài toán DT087
+2025,Allegretta [2],Đo lường,Luật Tranco Top 1M + VT < 4 trên dữ liệu CTA,Dữ liệu không công khai; bỏ sót dịch vụ ngoài Tranco
+2025,"Omolara, Alawida [23]",Phát hiện URL,Ensemble nhiều mô hình học máy,Chỉ phân độc hại/lành tính
+2024,Tania [27],Đo lường,Phân loại kho mã độc trên GitHub,Chỉ một dịch vụ
+2023,Saha Roy [26],Đo lường,Lừa đảo trên dịch vụ tạo web miễn phí,"Lừa đảo, không phải phát tán mã độc"
+2023,Al lelah [3],Tổng quan,Lạm dụng dịch vụ hợp pháp làm C&C,Chỉ kênh điều khiển
+2022,Aljabri [1],Phát hiện URL,Tổng quan đặc trưng và mô hình,Ít bàn về URL trên tên miền hợp pháp
+2022,Alsaedi [5],Phát hiện URL,Đặc trưng tình báo + ensemble,Không tách dịch vụ bị lạm dụng
+2021,Ife [12],Đo lường,Theo dõi chiến dịch trước/sau khi bị gỡ,"Dữ liệu 2015-2016, không công khai"
+2020,"Maroofi, COMAR [21]",Phân loại tên miền,"38 đặc trưng, 7 nhóm",Không xét dịch vụ dùng chung
+2020,Griffioen [10],Chất lượng dữ liệu,Đánh giá nguồn tình báo mở,Không phân loại dịch vụ
+2019,Le Page [14],Phân loại tên miền,9 đặc trưng lịch sử tên miền,Chỉ lừa đảo; dữ liệu cũ
+2019,Peng [25],Độ tin cậy nhãn,Phân tích cách VirusTotal gán nhãn,Cho thấy ngưỡng VT không ổn định
+2017,Lever [16],Đo lường,5 năm lưu lượng mạng mã độc,Không xét URL phát tán
+2017,Alrwais [4],Đo lường,Hosting chống gỡ trong mạng hợp pháp,"Mức IP, không mức dịch vụ"
+2016-18,"Liao [17], [18]",Đo lường,Kho độc hại trên đám mây,Chỉ lưu trữ đám mây
+2015,Han [11],Đo lường,Mã độc dùng Amazon EC2,"Một nhà cung cấp, dữ liệu cũ"

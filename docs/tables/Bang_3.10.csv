@@ -1,0 +1,10 @@
+﻿Chỉ số,"Bài báo [2] (CTA, 2020-2023)",Đồ án (URLhaus 90 ngày),Nhận xét
+Tỷ lệ eSLD bị lạm dụng (luật gốc),"2,2%","7,91% (115/1.454)","Khác quy mô, không so trực tiếp"
+Phần số báo cáo của nhóm bị lạm dụng,"33,1%","96,05%; bỏ GitHub: 36,3% (bootstrap 95% toàn bộ: 26,1-98,7%)",Gần bài báo khi bỏ chiến dịch GitHub
+Số báo cáo trung vị: bị lạm dụng / tất cả,3 / 1,"2 / 1 (Mann-Whitney p = 1,5·10⁻⁶)",Cùng chiều
+Chỉ bị báo cáo 1 lần: bị lạm dụng / tất cả,"39,7% / 74,1%","47,0% / 58,3%",Cùng chiều
+Chỉ một bên báo cáo (tất cả),"97,1%","92,4%",Gần nhau
+Thời gian được báo cáo trung vị (ngày): bị lạm dụng / tất cả,27 / 1,0 / 0,Khác: cửa sổ 90 ngày quá ngắn
+URL còn online: bị lạm dụng / tên miền khác,"19,9% / 7,0%","87,9% / 4,4%; bỏ GitHub: 3,9% / 4,4%",Cùng chiều nhờ GitHub; bỏ GitHub thì ngược
+Precision / recall của luật gốc,Không đo,"1,00 / 0,65 (CV); 1,00 / 0,75 (test giữ riêng)",Đồ án bổ sung
+"Mô hình thay luật gốc (F1, CV theo nhóm)",Không có,"0,891 so với 0,782 (p = 0,011)",Đồ án bổ sung

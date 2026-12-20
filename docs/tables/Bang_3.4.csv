@@ -1,0 +1,4 @@
+﻿Mô hình,ROC-AUC,Average Precision
+Hồi quy logistic,"0,925","0,954"
+Random Forest,"0,978","0,984"
+Histogram Gradient Boosting,"0,973","0,980"

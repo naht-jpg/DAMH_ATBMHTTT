@@ -107,6 +107,7 @@ def make_project(dest: Path, seed: int = 0, n_ip: int = 300) -> Path:
     cfg["model"]["n_repeats"] = 2          # test chỉ kiểm tra luồng chạy, không cần nhiều lần lặp
     cfg["model"]["rf_trees"] = 25
     cfg["analysis"]["n_boot"] = 200
+    cfg.setdefault("data", {})["mode"] = "midterm"   # fixture là snapshot kiểu giữa kỳ
     (dest / "config.yaml").write_text(yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False), encoding="utf-8")
     return dest / "config.yaml"
 

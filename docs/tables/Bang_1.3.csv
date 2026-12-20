@@ -1,0 +1,6 @@
+﻿Câu hỏi,Giả thuyết,Đối tượng đánh giá
+CH1. Bao nhiêu dịch vụ Internet bị malware lạm dụng?,GT1: một phần nhỏ eSLD (dịch vụ bị lạm dụng) chiếm phần số báo cáo lớn không cân xứng,"Tỷ lệ eSLD, tỷ lệ báo cáo, khoảng tin cậy bootstrap"
+CH2. Tên miền bị lạm dụng khác tên miền độc hại thế nào?,GT2: nhóm bị lạm dụng có nhiều báo cáo hơn và được báo cáo trong thời gian dài hơn,"Trung vị, Mann-Whitney U, rank-biserial"
+CH3. Loại dịch vụ nào bị lạm dụng?,"GT3: lạm dụng tập trung vào vài loại dịch vụ (kho mã nguồn, cloud/CDN, chia sẻ tệp)","Phân bố theo loại dịch vụ, độ bao phủ bộ luật phân loại"
+CH4. Nội dung độc hại tồn tại bao lâu?,GT4: URL trên dịch vụ bị lạm dụng còn online lâu hơn URL trên tên miền khác,"Tỷ lệ còn online, Kaplan-Meier (thụ động)"
+CH5 (cải tiến). Mô hình có nhận diện tốt hơn luật gốc không?,"GT5: F1 cao hơn luật có ý nghĩa thống kê, precision ≥ 0,9, giữ được trên dữ liệu mới","P, R, F1; corrected t-test; tập test theo thời gian"

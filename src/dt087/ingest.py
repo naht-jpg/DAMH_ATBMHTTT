@@ -132,24 +132,65 @@ def _records_from_csv(path: Path) -> tuple[list[dict], dict]:
     return out, stats
 
 
+def data_mode(cfg: Config) -> str:
+    return (cfg.raw.get("data") or {}).get("mode", "midterm")
+
+
 def source_files(cfg: Config) -> list[Path]:
-    """Tất cả file nguồn: snapshot JSON cũ (theo tên, giống bản giữa kỳ) rồi tới CSV gốc mới (theo thời gian tải)."""
+    """File nguồn theo chế độ dữ liệu (config.yaml > data.mode).
+
+    - midterm: snapshot JSON (theo tên) rồi CSV 30 ngày trong raw_csv_dir (theo tên) — đúng bộ dữ liệu giữa kỳ.
+    - full90 : mọi file .csv/.txt trong full_dump_dir (kể cả thư mục con do giải nén tạo ra), xếp theo thời điểm xuất.
+    """
+    if data_mode(cfg) == "full90":
+        d = cfg.path("full_dump_dir")
+        files = [f for f in d.rglob("*") if f.is_file() and f.suffix.lower() in (".csv", ".txt")]
+        return sorted(files, key=lambda f: (dump_time(f) or pd.Timestamp.min.tz_localize("UTC"), str(f)))
     return (sorted(cfg.path("snapshots_dir").glob("snapshot_*.json"))
             + sorted(cfg.path("raw_csv_dir").glob("recent_*.csv")))
+
+
+def dump_time(path: Path):
+    """Thời điểm xuất file đọc từ dòng '# Last updated: YYYY-MM-DD HH:MM:SS (UTC)' ở đầu file dump của URLhaus."""
+    import re
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        for _, line in zip(range(30), fh):
+            m = re.search(r"Last updated:\s*([0-9-]+ [0-9:]+)", line)
+            if m:
+                return pd.Timestamp(m.group(1), tz="UTC")
+    return None
 
 
 def load_urls(cfg: Config) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Đọc mọi nguồn, chuẩn hóa, loại trùng theo URL. Trả về (bảng URL, thống kê từng file)."""
     files = source_files(cfg)
+    mode = data_mode(cfg)
     if not files:
-        raise FileNotFoundError("Chưa có dữ liệu URLhaus: bật flags.fetch_urlhaus hoặc chép snapshot vào data/.")
+        where = "data/urlhaus_full/" if mode == "full90" else "data/urlhaus_snapshots/"
+        raise FileNotFoundError(f"Chưa có dữ liệu URLhaus cho chế độ '{mode}': chép file vào {where}")
+    window = int((cfg.raw.get("data") or {}).get("window_days", 90))
     recs, per_file = [], []
     for order, f in enumerate(files):
         rows, st = (_records_from_json if f.suffix == ".json" else _records_from_csv)(f)
+        st = {"file": f.name, **st}
+        if mode == "full90":
+            t_dump = dump_time(f)
+            if t_dump is None:
+                raise ValueError(f"{f.name}: không thấy dòng 'Last updated' của URLhaus, không lọc được {window} ngày")
+            start = t_dump - pd.Timedelta(days=window)
+            ts = pd.to_datetime(pd.Series([r["date_added"] for r in rows], dtype="object"), errors="coerce", utc=True)
+            keep = (ts >= start).to_numpy()
+            # Phần cũ hơn cửa sổ chỉ gồm URL CÒN online (URLhaus chỉ giữ URL cũ nếu còn hoạt động) -> lệch, bỏ.
+            old = [r for r, k in zip(rows, keep) if not k]
+            st.update(dump_time=str(t_dump), window_start=str(start), rows_in_window=int(keep.sum()),
+                      rows_older_dropped=len(old),
+                      older_online_share_pct=round(100 * sum((r["url_status"] or "") == "online" for r in old)
+                                                   / max(len(old), 1), 2))
+            rows = [r for r, k in zip(rows, keep) if k]
         for r in rows:
             r["source_file"], r["source_order"] = f.name, order
         recs.extend(rows)
-        per_file.append({"file": f.name, **st})
+        per_file.append(st)
     df = pd.DataFrame(recs)
     n_raw = len(df)
     df = df[df["url"].notna()].copy()
@@ -172,7 +213,8 @@ def load_urls(cfg: Config) -> tuple[pd.DataFrame, pd.DataFrame]:
     df["is_online"] = df["url_status"].astype(str).str.lower().eq("online")
     df = df.sort_values(["ts", "url"], kind="stable").reset_index(drop=True)
     pf = pd.DataFrame(per_file)
-    pf.attrs.update({"rows_raw": n_raw, "missing_url": n_missing_url, "duplicates_removed": n_dups})
+    pf.attrs.update({"rows_raw": n_raw, "missing_url": n_missing_url, "duplicates_removed": n_dups, "mode": mode,
+                     "window_days": window if mode == "full90" else None})
     return df, pf
 
 
@@ -182,6 +224,8 @@ def quality_report(urls: pd.DataFrame, per_file: pd.DataFrame) -> dict:
     n = len(urls)
     t = urls["ts"].dropna()
     return {
+        "data_mode": per_file.attrs.get("mode", "midterm"),
+        "window_days": per_file.attrs.get("window_days"),
         "files": per_file.to_dict(orient="records"),
         "rows_raw_all_files": int(per_file.attrs.get("rows_raw", 0)),
         "rows_missing_url": int(per_file.attrs.get("missing_url", 0)),

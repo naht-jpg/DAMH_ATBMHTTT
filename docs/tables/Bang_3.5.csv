@@ -1,0 +1,4 @@
+﻿Mô hình,Chênh F1,Khoảng tin cậy 95%,p-value,Số lần thắng
+Hồi quy logistic,"+0,109","+0,026 - +0,193","0,011",93%
+Random Forest,"+0,135","+0,050 - +0,221","0,002",99%
+Histogram Gradient Boosting,"+0,129","+0,036 - +0,222","0,007",94%

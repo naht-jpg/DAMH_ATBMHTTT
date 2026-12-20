@@ -1,0 +1,8 @@
+﻿Nguồn,Xuất xứ,Nội dung,Cập nhật,Dùng trong đề tài
+URLhaus,"abuse.ch, từ 2018","URL phát tán mã độc do cộng đồng báo cáo, có thẻ họ mã độc, trạng thái",Liên tục; bản dump 90 ngày,Có - dữ liệu chính
+Tranco Top 1M [15],"Le Pochat, NDSS 2019",Xếp hạng 1 triệu tên miền phổ biến,Hằng ngày,Có - độ phổ biến
+VirusTotal,Google,"Kết quả quét của hơn 70 engine; uy tín, ngày đăng ký, các bảng xếp hạng","Liên tục, nhãn thay đổi [25]",Có - 1.454 eSLD
+Dữ liệu CTA [2],Cyber Threat Alliance,Chỉ báo chia sẻ giữa thành viên,Không công khai,Không truy cập được
+MalwareBazaar,abuse.ch,"Mẫu mã độc (tệp, mã băm)",Liên tục,Không - dữ liệu tệp
+ThreatFox,abuse.ch,"Chỉ báo xâm nhập, chủ yếu C&C",Liên tục,Không - khác kênh phát tán
+"PhishTank, OpenPhish",Cộng đồng / thương mại,URL lừa đảo,Liên tục,Không - lừa đảo

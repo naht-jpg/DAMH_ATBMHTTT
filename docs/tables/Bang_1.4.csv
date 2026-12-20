@@ -1,0 +1,8 @@
+﻿Tiêu chí,Dịch vụ hợp pháp bị lạm dụng (lớp 1),Tên miền do kẻ tấn công lập (lớp 0)
+Chủ sở hữu,Công ty hoặc tổ chức hợp pháp,Kẻ tấn công
+Tuổi tên miền,Thường nhiều năm,Thường vài ngày đến vài tháng
+Độ phổ biến,Có mặt trên các bảng xếp hạng (Tranco và các bảng khác),Hầu như không có
+Số phát hiện VirusTotal,"Thấp, vì đa phần nội dung là lành tính","Cao, nhưng thay đổi theo thời gian"
+Người dùng hợp pháp,Rất nhiều,Không có
+Cách xử lý đúng,Báo nhà cung cấp gỡ từng URL,Chặn toàn bộ tên miền
+Ví dụ trong dữ liệu,"github.com, dropbox.com, bore.pub","img-codes-cloude[.]info, update-acrobatdc[.]shop"

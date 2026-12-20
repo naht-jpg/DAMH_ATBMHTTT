@@ -1,0 +1,5 @@
+﻿Phương pháp,Cấu hình,Tiền xử lý
+Luật gốc [2],in_tranco = 1 và det < 4; không học tham số,Không
+Hồi quy logistic,"Phạt L2 với C = 1, class_weight = balanced, lbfgs, max_iter = 5.000, ngưỡng 0,5",Chuẩn hóa z-score
+Random Forest,"300 cây, min_samples_leaf = 2, class_weight = balanced, random_state = 42 + r",Không
+Histogram Gradient Boosting,"max_depth = 3, learning_rate = 0,1, max_iter = 200, l2_regularization = 1, class_weight = balanced",Không

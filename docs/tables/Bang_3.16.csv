@@ -1,0 +1,4 @@
+﻿Tiêu chí,Điều kiện,Kết quả,Đạt
+TC1 (cải tiến),"F1 logreg - F1 luật gốc > 0, KTC 95% không chứa 0","+0,109 [+0,026; +0,193], p = 0,011",Có
+TC2 (an toàn),"Precision trung bình ≥ 0,9","0,963",Có
+TC3 (holdout),F1 mô hình ≥ F1 luật gốc,"0,862 so với 0,857; KTC 95%: -0,10 đến +0,12","Đạt, nhưng chỉ ngang"

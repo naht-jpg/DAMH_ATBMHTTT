@@ -245,9 +245,24 @@ def coefficients(est) -> pd.Series | None:
 
 
 # ------------------------------------------------------------------ holdout
-def holdout_template(F: pd.DataFrame, dev_labels: pd.DataFrame, size: int, seed: int) -> pd.DataFrame:
+def holdout_template(F: pd.DataFrame, dev_labels: pd.DataFrame, size: int, seed: int,
+                     new_since: pd.Timestamp | None = None) -> pd.DataFrame:
+    """Chọn tên miền cho tập kiểm tra giữ riêng (chưa có nhãn phát triển, có đủ dữ liệu VirusTotal).
+
+    new_since: chỉ lấy tên miền xuất hiện lần đầu SAU mốc này (holdout theo thời gian: dữ liệu mô hình chưa từng thấy).
+    Khi có mốc này, chia đều trong / ngoài Tranco để tập kiểm tra có đủ cả hai lớp.
+    """
     pool = F[(F["has_vt_full"] == 1) & ~F["esld"].isin(set(dev_labels["esld"]))]
-    pick = pool.sample(n=min(size, len(pool)), random_state=seed)[["esld"]].sort_values("esld")
+    if new_since is None:
+        pick = pool.sample(n=min(size, len(pool)), random_state=seed)[["esld"]]
+    else:
+        pool = pool[pd.to_datetime(pool["first"], utc=True) > new_since]
+        parts = []
+        for flag, n in ((1, size // 2), (0, size - size // 2)):
+            sub = pool[pool["in_tranco"] == flag]
+            parts.append(sub.sample(n=min(n, len(sub)), random_state=seed)[["esld"]])
+        pick = pd.concat(parts)
+    pick = pick.sort_values("esld")
     pick["label"] = ""
     pick["tra_cuu"] = "https://www.google.com/search?q=%22" + pick["esld"] + "%22"
     pick["ghi_chu"] = ""

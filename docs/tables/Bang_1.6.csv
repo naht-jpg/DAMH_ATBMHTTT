@@ -1,0 +1,11 @@
+﻿Công cụ,Phiên bản,Vai trò
+Python,3.13.1,Ngôn ngữ lập trình chính
+"pandas, NumPy",3.0.6; 2.5.4,"Đọc, làm sạch, gộp và thống kê dữ liệu"
+scikit-learn,1.9.1,"Mô hình, kiểm định chéo, chỉ số đánh giá"
+SciPy,1.18.1,Kiểm định thống kê
+shap,-,Giải thích mô hình (LinearExplainer)
+NetworkX,3.6.1,"Dựng đồ thị hai phía, tính độ trung tâm"
+"Matplotlib, Plotly",3.11.2; 7.1.0,Biểu đồ tĩnh và bản đồ tương tác
+tldextract,5.4.0,Trích eSLD từ hostname
+"requests, PyYAML",2.34.2; 6.0.3,Gọi API URLhaus/VirusTotal; đọc cấu hình
+"VS Code, Jupyter",-,"Môi trường phát triển, notebook demo"

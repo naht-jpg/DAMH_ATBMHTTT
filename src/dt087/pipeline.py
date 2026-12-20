@@ -58,7 +58,12 @@ class Pipeline:
             cache = VTCache(self.cfg)
             eslds = list(self.R["urls"]["esld"].dropna().unique())
             if self.cfg["flags"]["query_vt"]:
-                order = (self.R["dom_urls"].groupby("esld").size().sort_values(ascending=False).index.tolist())
+                # Ưu tiên tên miền trong Tranco (bài báo chỉ cần VT cho nhóm này), rồi tên miền có nhãn, rồi còn lại
+                cnt = self.R["dom_urls"].groupby("esld").size().sort_values(ascending=False)
+                in_tr = set(tranco["domain"])
+                lp = self.cfg.path("labels_dev")
+                labeled = set(pd.read_csv(lp)["esld"]) if lp.exists() else set()
+                order = sorted(cnt.index, key=lambda e: (e not in in_tr, e not in labeled, -cnt[e]))
                 cache.fill(order, self.cfg, self.run)
             cache.save()
             self.run.register_input("vt_cache", cache.path)
@@ -104,11 +109,43 @@ class Pipeline:
             out.save_json({k: v for k, v in rq3.items() if k not in ("table", "unclassified")},
                           "03_baseline/rq3_coverage.json")
             self._fig(plots.overview(rq1, dt, sens, a["abuse_threshold"], out.path("figures/rq1_rq2_overview.png")))
+            rob = self._robustness(dt, a)
+            out.save_csv(rob, "03_baseline/robustness_campaign.csv")
             self.R.update(dt=dt, abused=abused, groups=groups, rq1=rq1, sens=sens, rq2_comp=comp, rq2_tests=tests,
-                          boot=boot, rq3=rq3)
+                          boot=boot, rq3=rq3, robustness=rob)
             self.log.info(f"RQ1: {rq1['n_abused']} eSLD bị lạm dụng ({rq1['abused_share_eslds_%']}%), "
                           f"{rq1['abused_share_reports_%']}% số báo cáo")
         return self
+
+    def _robustness(self, dt, a):
+        """Các chỉ số RQ1–RQ2 tính lại khi bỏ đợt lạm dụng lớn nhất, để kết luận không chỉ do một chiến dịch."""
+        urls, thr = self.R["urls"], a["abuse_threshold"]
+        camp = set(a.get("campaign_eslds") or [])
+        top_rep = urls["reporter"].value_counts()
+        top_rep = top_rep.index[0] if len(top_rep) else None
+        variants = [("Toàn bộ dữ liệu", urls)]
+        if camp:
+            variants.append(("Bỏ " + ", ".join(sorted(camp)), urls[~urls["esld"].isin(camp)]))
+        if top_rep is not None:
+            variants.append((f"Bỏ người báo cáo nhiều nhất ({top_rep})", urls[urls["reporter"] != top_rep]))
+        rows = []
+        for name, u in variants:
+            d = analysis.domain_table(u, self.R["tranco"], self.R["vt"], thr)
+            ab = d["nhom"] == analysis.GROUP_ABUSED
+            rows.append({"bien_the": name, "so_url": len(u), "so_eSLD": len(d), "so_bi_lam_dung": int(ab.sum()),
+                         "ty_le_eSLD_%": round(100 * ab.mean(), 2) if len(d) else None,
+                         "ty_le_bao_cao_%": round(100 * d.loc[ab, "reports"].sum() / max(d["reports"].sum(), 1), 2),
+                         "bao_cao_trung_vi_bi_lam_dung": d.loc[ab, "reports"].median(),
+                         "bao_cao_trung_vi_tat_ca": d["reports"].median(),
+                         "thoi_gian_trung_vi_bi_lam_dung": round(d.loc[ab, "period_days"].median(), 2),
+                         "thoi_gian_trung_vi_tat_ca": round(d["period_days"].median(), 2),
+                         "chi_1_ben_bao_cao_%": round(100 * (d["reporters"] == 1).mean(), 1),
+                         "online_url_bi_lam_dung_%": round(100 * u.loc[u["esld"].isin(set(d.loc[ab, "esld"])),
+                                                                      "is_online"].mean(), 1),
+                         "online_url_ten_mien_khac_%": round(100 * u.loc[u["kind"].eq("domain")
+                                                                        & ~u["esld"].isin(set(d.loc[ab, "esld"])),
+                                                                        "is_online"].mean(), 1)})
+        return pd.DataFrame(rows)
 
     def paper_compare(self):
         from . import paper_compare as pc
@@ -289,9 +326,11 @@ class Pipeline:
                     if holdout.get("warning"):
                         self.log.info("CẢNH BÁO: " + holdout["warning"])
             else:
-                tpl = model.holdout_template(F, lab, m["holdout_size"], m["holdout_seed"])
-                tp = hp.with_name("labels_holdout_TEMPLATE.csv")
-                if not tp.exists():
+                full90 = ingest.data_mode(self.cfg) == "full90"
+                since = pd.Timestamp(m["holdout_new_since"], tz="UTC") if full90 and m.get("holdout_new_since") else None
+                tpl = model.holdout_template(F, lab, m["holdout_size"], m["holdout_seed"], since)
+                tp = hp.with_name("labels_holdout_TEMPLATE_full90.csv" if full90 else "labels_holdout_TEMPLATE.csv")
+                if full90 or not tp.exists():   # full90: cập nhật lại mỗi lần chạy vì VirusTotal được tra dần
                     tpl.to_csv(tp, index=False, encoding="utf-8-sig")
                 self.log.info(f"Chưa có holdout. Đã tạo mẫu {tp.name} ({len(tpl)} tên miền chưa gán nhãn): "
                               "gán nhãn rồi đổi tên thành labels_holdout.csv.")
