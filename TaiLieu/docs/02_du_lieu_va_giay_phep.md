@@ -1,4 +1,4 @@
-# Dữ liệu, phiên bản và giấy phép (Bước 2)
+# Dữ liệu, phiên bản và giấy phép
 
 Mọi lần chạy ghi checksum SHA256 của từng file đầu vào vào `output/runs/<run_id>/run_manifest.json`. Thống kê chất lượng và schema nằm ở `02_data/quality_report.json` và `02_data/schema.json` của lần chạy đó.
 
@@ -11,7 +11,7 @@ Mọi lần chạy ghi checksum SHA256 của từng file đầu vào vào `outpu
 | **VirusTotal** API v3 | Số phát hiện, danh tiếng, tuổi tên miền | Endpoint `/domains/{domain}`, khóa Public API | Thời điểm tra từng tên miền (`queried_at` trong cache) | Public API: 500 yêu cầu/ngày, 4/phút; **không dùng cho sản phẩm hay dịch vụ thương mại**; không lập nhiều tài khoản để vượt giới hạn. Xem [Public vs Premium API](https://docs.virustotal.com/docs/public-vs-premium-api) |
 | **DB-IP Country Lite** (tùy chọn) | Quốc gia của URL dùng địa chỉ IP | Tải file CSV hằng tháng | Tháng phiên bản | CC BY 4.0, cần ghi nguồn "IP Geolocation by DB-IP". Xem [db-ip.com](https://db-ip.com/db/download/ip-to-country-lite) |
 
-Lưu ý: số phát hiện trên VirusTotal **thay đổi theo thời gian**. Bản giữa kỳ tra 64 tên miền một lần, sau đó tra đủ 420 tên miền một lần nữa. Pipeline dùng lần tra đầy đủ (mới hơn) cho mọi phân tích, và lưu bảng chênh lệch giữa hai lần ở `03_baseline/vt_drift.csv`. Vì vậy số tên miền bị lạm dụng ở RQ1 có thể khác bản giữa kỳ một chút (ví dụ 49 so với 47).
+Lưu ý: số phát hiện trên VirusTotal **thay đổi theo thời gian**. Lần tra đầu chỉ gồm 64 tên miền, sau đó tra đủ 420 tên miền một lần nữa. Pipeline dùng lần tra đầy đủ (mới hơn) cho mọi phân tích, và lưu bảng chênh lệch giữa hai lần ở `03_baseline/vt_drift.csv`. Vì vậy số tên miền bị lạm dụng ở RQ1 có thể khác lần tra đầu một chút (ví dụ 49 so với 47).
 
 ## 2. Schema sau ingest (bảng URL)
 

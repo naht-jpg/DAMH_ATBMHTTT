@@ -1,4 +1,4 @@
-# Phiếu tái lập bài báo (Bước 1)
+# Phiếu tái lập bài báo
 
 **Bài báo:** D. Allegretta và cộng sự, *Web of shadows: Investigating malware abuse of internet services*, Computers & Security 149 (2025) 104182. DOI [10.1016/j.cose.2024.104182](https://doi.org/10.1016/j.cose.2024.104182). Giấy phép bài báo: CC BY-NC 4.0.
 

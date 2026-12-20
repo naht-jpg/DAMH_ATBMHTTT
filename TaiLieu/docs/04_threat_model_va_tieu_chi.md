@@ -1,13 +1,13 @@
-# EDA, threat model và tiêu chí thành công (Bước 4)
+# EDA, threat model và tiêu chí thành công
 
-> **Ghi chú trung thực về thời điểm.** Bản giữa kỳ đã huấn luyện thử mô hình (kiểm định chéo phân tầng thường) **trước khi** viết tài liệu này. Các tiêu chí dưới đây được đặt ngày **18/10/2026**, sau khi đã thấy kết quả sơ bộ đó. Vì vậy, chỉ những đánh giá sau đây mới được coi là kiểm định theo tiêu chí đặt trước:
+> **Ghi chú trung thực về thời điểm.** Trước khi viết tài liệu này, mô hình đã được huấn luyện thử (kiểm định chéo phân tầng thường). Các tiêu chí dưới đây được đặt ngày **18/10/2026**, sau khi đã thấy kết quả sơ bộ đó. Vì vậy, chỉ những đánh giá sau đây mới được coi là kiểm định theo tiêu chí đặt trước:
 > (a) kiểm định chéo **theo nhóm** (StratifiedGroupKFold), và
 > (b) tập **holdout** gán nhãn mới, chỉ đánh giá một lần.
-> Kết quả của kiểm định chéo phân tầng thường được giữ lại để đối chiếu với bản giữa kỳ.
+> Kết quả của kiểm định chéo phân tầng thường được giữ lại để đối chiếu.
 
 ## 1. EDA: những đặc điểm dữ liệu ảnh hưởng tới thiết kế
 
-Các số liệu được tính lại ở mỗi lần chạy (`02_data/quality_report.json`, `07_report/coverage.json`). Những điểm chính của dữ liệu thật trong bản giữa kỳ:
+Các số liệu được tính lại ở mỗi lần chạy (`02_data/quality_report.json`, `07_report/coverage.json`). Những điểm chính của dữ liệu thật ở lần phân tích đầu:
 
 | Quan sát | Hệ quả cho thiết kế |
 |---|---|

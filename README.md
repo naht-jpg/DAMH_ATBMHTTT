@@ -2,30 +2,17 @@
 
 Đồ án môn An toàn & Bảo mật Hệ thống thông tin. Thực hiện: **Trần Minh Nhật – 1150080068 – 11CNPM1**.
 
-Nội dung (bản cuối kỳ):
+Nội dung:
 - **Bài toán:** phân loại một tên miền chính (eSLD) trên URLhaus là *dịch vụ hợp pháp bị malware lạm dụng* (lớp 1) hay *tên miền do kẻ tấn công lập* (lớp 0), trên dữ liệu công khai **URLhaus + Tranco Top 1M + VirusTotal**.
 - **Mô hình:** hồi quy logistic 12 đặc trưng, so với luật gốc của bài báo *Web of shadows* (Allegretta et al., Computers & Security 149, 2025, DOI [10.1016/j.cose.2024.104182](https://doi.org/10.1016/j.cose.2024.104182)), Random Forest và Gradient Boosting.
 - **Đánh giá:** CV 5 phần × 20 lần chia theo nhóm, corrected t-test, hiệu chuẩn (ECE/Brier), DCA, tập test giữ riêng theo thời gian chấm một lần, giải thích bằng SHAP.
 - **Ứng dụng:** bản đồ dịch vụ bị lạm dụng – họ malware (tĩnh + tương tác).
 
-Notebook tổng và demo: `notebooks/DT087_final.ipynb`. Toàn bộ hình, sơ đồ và bảng dùng trong báo cáo cuối kỳ nằm trong `docs/figures/` và `docs/tables/`, đặt tên theo đúng số hình/bảng trong báo cáo (xem mục 9). Báo cáo Word nộp riêng qua Google Drive của lớp, không lưu trên repo. Các tài liệu `TaiLieu/docs/` và notebook trong `notebooks/archive/` là của giai đoạn giữa kỳ (tái lập bài báo), giữ lại để tham khảo.
+Notebook tổng và demo: `notebooks/DT087_final.ipynb`. Toàn bộ hình, sơ đồ và bảng dùng trong báo cáo nằm trong `docs/figures/` và `docs/tables/`, đặt tên theo đúng số hình/bảng trong báo cáo (xem mục 7). Báo cáo Word nộp riêng qua Google Drive của lớp, không lưu trên repo. Các tài liệu trong `TaiLieu/docs/` và notebook trong `notebooks/archive/` ghi lại phần tái lập bài báo, giữ lại để tham khảo.
 
 > **An toàn:** dự án chỉ dùng metadata công khai. Không truy cập, tải hay phân giải DNS bất kỳ URL hoặc tên miền độc hại nào. Không chạy mẫu malware. Không quét hay tấn công mục tiêu thật.
 
-## 1. Tám bước của đề tài nằm ở đâu
-
-| Bước | Nội dung | Ở đâu |
-|---|---|---|
-| 1 | Phiếu tái lập: bài toán, giả thuyết, pipeline, dữ liệu, metric, kết quả mục tiêu, hạn chế | `TaiLieu/docs/01_phieu_tai_lap.md` |
-| 2 | Nguồn dữ liệu, giấy phép, phiên bản, checksum, schema, thống kê chất lượng | `TaiLieu/docs/02_du_lieu_va_giay_phep.md`; mỗi lần chạy: `02_data/`, `run_manifest.json` |
-| 3 | Môi trường: khóa phiên bản, cấu trúc thư mục, seed, cấu hình phần cứng | `requirements*.txt`, `config.yaml`; mỗi lần chạy: `run_manifest.json` (phiên bản thư viện, CPU, RAM) |
-| 4 | EDA, threat model, leakage, mất cân bằng lớp, quyền riêng tư, ranh giới tin cậy, tiêu chí thành công | `TaiLieu/docs/04_threat_model_va_tieu_chi.md` |
-| 5 | Baseline, ingest, loại trùng, phân loại loại dịch vụ, phân tích thời gian; unit/integration/negative test | `src/dt087/`, `tests/` |
-| 6 | Ma trận thí nghiệm, kết quả thô, thời gian, tài nguyên, tham số | `TaiLieu/docs/06_ma_tran_thi_nghiem.md`; mỗi lần chạy: `timings.csv`, `config_used.yaml`, `06_model/cv_raw_results.csv` |
-| 7 | Coverage, trends, graph centrality, kiểm định/khoảng tin cậy, hiệu chuẩn, DCA, phân tích lỗi, ablation, SHAP | `notebooks/DT087_final.ipynb`; mỗi lần chạy: `03_` … `07_report/`, `figures/` |
-| 8 | Đóng gói demo, mã nguồn, báo cáo, hướng dẫn tái lập; quét bí mật | README này, `scripts/check_secrets.py`, `scripts/package_submission.py` |
-
-## 2. Cấu trúc thư mục
+## 1. Cấu trúc thư mục
 
 ```
 DT087/
@@ -41,14 +28,14 @@ DT087/
 │   ├── temporal.py graph.py geo.py  # xu hướng + RQ4, đồ thị + bản đồ, quốc gia của IP
 │   ├── model.py   report.py plots.py
 │   └── pipeline.py                  # điều phối các bước
-├── notebooks/DT087_final.ipynb      # notebook tổng cuối kỳ; Phần D là demo chạy mô hình
+├── notebooks/DT087_final.ipynb      # notebook tổng; Phần D là demo chạy mô hình
 ├── scripts/                 # run_all.py, extra_figures.py, slide_figures.py, final_figures.py,
 │                            # demo_predict.py, check_secrets.py, package_submission.py
 ├── tests/                   # pytest + bộ dữ liệu giả (tests/fixtures)
 ├── docs/
 │   ├── figures/             # hình, sơ đồ của báo cáo (Hinh_x.y_*.png, SoDo_x.y_*.png)
 │   └── tables/              # bảng của báo cáo dạng CSV (Bang_x.y.csv)
-├── TaiLieu/docs/            # tài liệu các bước 1, 2, 4, 6 (giữa kỳ)
+├── TaiLieu/docs/            # phiếu tái lập, dữ liệu và giấy phép, threat model, ma trận thí nghiệm
 ├── data/                    # dữ liệu gốc (KHÔNG nộp, trừ data/labels)
 │   ├── urlhaus_snapshots/   # snapshot JSON cũ
 │   ├── urlhaus_raw/         # file CSV gốc tải mới
@@ -60,7 +47,7 @@ DT087/
     └── runs/<run_id>/       # MỖI lần chạy một thư mục: kết quả, hình, log, timings, manifest
 ```
 
-## 3. Cài đặt (Windows / macOS / Linux, Python ≥ 3.11)
+## 2. Cài đặt (Windows / macOS / Linux, Python ≥ 3.11)
 
 ```bash
 cd DT087
@@ -72,7 +59,7 @@ pip freeze > requirements-lock.txt  # khóa lại đúng môi trường của m�
 
 Chép `.env.example` thành `.env` rồi điền `URLHAUS_AUTH_KEY` (đăng ký tại auth.abuse.ch) và `VT_API_KEY` (tài khoản VirusTotal). Chỉ cần khóa khi muốn tải dữ liệu mới.
 
-### Dùng lại dữ liệu đã có từ bản giữa kỳ (không phải gọi lại API)
+### Dùng lại dữ liệu đã tải trước đó (không phải gọi lại API)
 
 Chép từ thư mục dự án cũ sang dự án mới, **giữ nguyên tên**:
 
@@ -83,7 +70,7 @@ Chép từ thư mục dự án cũ sang dự án mới, **giữ nguyên tên**:
 | `output/vt_full.json`, `output/vt_progress.json` | `output/` (lần chạy đầu tự gộp vào `output/cache/vt_cache.json`) |
 | `output/analysis/labels.csv` | `data/labels/labels_dev.csv` (hoặc để ở chỗ cũ, pipeline tự chép) |
 
-## 4. Chạy
+## 3. Chạy
 
 - **Dòng lệnh:** `python scripts/run_all.py` (thêm `--tag ten` để đặt tên cho lần chạy). Sau bước mô hình, script **tự chạy** ba script vẽ hình bổ sung bên dưới (tắt bằng `--no-figures`); muốn chạy riêng cho một lần chạy có sẵn:
   ```bash
@@ -109,21 +96,14 @@ Kết quả của mỗi lần chạy nằm ở `output/runs/<run_id>/`:
 | `figures/` | Toàn bộ hình, bản đồ tương tác `.html` |
 | (gốc) | `config_used.yaml`, `run.log`, `timings.csv`, `run_manifest.json` |
 
-## 5. Quy trình holdout (bắt buộc làm đúng thứ tự)
+## 4. Quy trình holdout (bắt buộc làm đúng thứ tự)
 
 1. Lần chạy đầu tạo `data/labels/labels_holdout_TEMPLATE_full90.csv`: 60 tên miền chọn ngẫu nhiên (seed 2026) trong số tên miền xuất hiện lần đầu **sau** 02/10/2026, **chưa có trong tập phát triển**.
 2. Gán nhãn **trước khi** xem dự đoán của mô hình cho các tên miền này: chỉ dùng link tra cứu, không mở tên miền. Lưu thành `labels_holdout.csv`.
 3. Chạy lại pipeline **một lần**. Kết quả ở `06_model/holdout_result.json`, nhật ký ở `data/labels/holdout_evaluation_log.json`.
 4. Không chỉnh mô hình sau khi xem holdout. Nếu có chỉnh, pipeline sẽ cảnh báo và báo cáo phải ghi rõ.
 
-## 6. Khác với bản giữa kỳ
-
-- Luật bài báo kiểm tra **Tranco một cách tường minh**. VirusTotal dùng lần tra đầy đủ (mới hơn), nên RQ1 có thể lệch vài tên miền so với slide giữa kỳ (ví dụ 49 so với 47). Chênh lệch giữa hai lần tra nằm ở `vt_drift.csv`.
-- Tuổi tên miền tính tới **thời điểm cuối của dữ liệu**, không phải lúc chạy, nên chạy lại ngày nào cũng ra cùng kết quả.
-- Mô hình được đánh giá bằng **kiểm định chéo theo nhóm** (chống rò rỉ giữa các tên miền gần giống nhau), so với 3 mô hình, dùng corrected t-test và có holdout.
-- Thêm: kiểm định xu hướng (hồi quy và Mann–Kendall), betweenness, geolocation offline, test tự động, đo thời gian và tài nguyên, quét bí mật.
-
-## 7. Trước khi nộp
+## 5. Trước khi nộp
 
 ```bash
 python -m pytest
@@ -132,14 +112,14 @@ python scripts/package_submission.py     # tạo dist/DT087_TranMinhNhat_1150080
                                          # báo cáo, slide và kết quả lần chạy chính thức 20261204_224509_full90)
 ```
 
-## 8. Trích dẫn nguồn dữ liệu
+## 6. Trích dẫn nguồn dữ liệu
 
 - abuse.ch URLhaus – https://urlhaus.abuse.ch (điều khoản: https://abuse.ch/terms-of-use/)
 - V. Le Pochat et al., *Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation*, NDSS 2019. Danh sách ID `Q2K34`, https://tranco-list.eu
 - VirusTotal API v3 (Public API, mục đích phi thương mại) – https://docs.virustotal.com
 - (Nếu dùng) IP Geolocation by DB-IP – https://db-ip.com (CC BY 4.0)
 
-## 9. Hình và bảng của báo cáo (`docs/`)
+## 7. Hình và bảng của báo cáo (`docs/`)
 
 Các hình được vẽ từ lần chạy chính thức `20261204_224509_full90` (script trong `scripts/` và `src/dt087/plots.py`); sơ đồ kiến trúc vẽ riêng. Bảng được xuất từ báo cáo sang CSV (UTF-8, mở được bằng Excel).
 

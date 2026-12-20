@@ -1,4 +1,4 @@
-# Ma trận thí nghiệm (Bước 6)
+# Ma trận thí nghiệm
 
 Mọi tham số nằm trong `config.yaml`; bản sao được lưu ở `output/runs/<run_id>/config_used.yaml`. Thời gian, CPU và bộ nhớ của từng bước ghi ở `timings.csv`, số lần gọi API ở `run_manifest.json → counters`. Kết quả thô (từng phần kiểm định chéo) được lưu nguyên, không lọc.
 
@@ -8,7 +8,7 @@ Mọi tham số nằm trong `config.yaml`; bản sao được lưu ở `output/r
 | E2 | Độ nhạy ngưỡng | Ngưỡng VT ∈ {1, 2, 4, 6, 10} | Tranco | Tất định | `rq1_threshold_sensitivity.csv` |
 | E3 | Kiểm định RQ2 | Chỉ số: số báo cáo, thời gian, số người báo cáo | Nhóm theo E1 | Tất định | `rq2_mannwhitney.csv` |
 | E4 | Bootstrap khoảng tin cậy | Seed ∈ {0, 1, 2} | 2000 lần lấy mẫu | 3 seed | `rq2_bootstrap_ci.csv` |
-| E5 | RQ3 loại dịch vụ | Bộ luật v1 (giữa kỳ) / v2 (mở rộng) | Nhóm theo E1 | Tất định | `rq3_service_categories.csv`, `rq3_coverage.json` |
+| E5 | RQ3 loại dịch vụ | Bộ luật v1 (ban đầu) / v2 (mở rộng) | Nhóm theo E1 | Tất định | `rq3_service_categories.csv`, `rq3_coverage.json` |
 | E6 | Xu hướng và RQ4 | Nhóm URL | Bỏ ngày đầu/cuối | Tất định | `04_temporal/*` |
 | E7 | Độ trung tâm đồ thị | — | Thẻ họ malware (lọc thẻ chung) | betweenness: seed 0 | `05_graph/*` |
 | E8 | So sánh mô hình | Mô hình ∈ {baseline, logreg, random_forest, hist_gb} × cách chia ∈ {phân tầng, theo nhóm} | 12 đặc trưng, tập nhãn phát triển | 5 phần × 20 lần, seed 42 + lần lặp | `06_model/cv_raw_results.csv`, `cv_summary.csv`, `cv_paired_tests.csv`, `cv_pooled_*.csv` |
