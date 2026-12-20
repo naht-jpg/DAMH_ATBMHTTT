@@ -1,0 +1,50 @@
+{
+  "data_mode": "full90",
+  "window_days": 90,
+  "files": [
+    {
+      "file": "csv.txt",
+      "comment_lines": 9,
+      "data_lines": 181401,
+      "malformed_short": 0,
+      "malformed_long": 0,
+      "parsed": 181401,
+      "dump_time": "2026-12-01 04:59:05+00:00",
+      "window_start": "2026-09-02 04:59:05+00:00",
+      "rows_in_window": 172022,
+      "rows_older_dropped": 9379,
+      "older_online_share_pct": 100.0
+    }
+  ],
+  "rows_raw_all_files": 172022,
+  "rows_missing_url": 0,
+  "duplicates_removed": 0,
+  "malformed_rows": 0,
+  "unique_urls": 172022,
+  "unique_eslds": 1454,
+  "date_min": "2026-09-02 05:02:16+00:00",
+  "date_max": "2026-12-01 04:59:05+00:00",
+  "span_days": 90.0,
+  "unparseable_date": 0,
+  "null_share_%": {
+    "date_added": 0.0,
+    "url_status": 0.0,
+    "last_online": 3.58,
+    "threat": 0.0,
+    "reporter": 0.0
+  },
+  "empty_tags_%": 4.71,
+  "host_kind_%": {
+    "domain": 74.63,
+    "ip": 25.37,
+    "other": 0.0
+  },
+  "url_status_%": {
+    "online": 64.1,
+    "offline": 35.9
+  },
+  "threat_%": {
+    "malware_download": 100.0,
+    "c2": 0.0
+  }
+}

@@ -1,0 +1,3929 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d2" for="node" attr.name="reports" attr.type="long" />
+  <key id="d1" for="node" attr.name="category" attr.type="string" />
+  <key id="d0" for="node" attr.name="kind" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="githubusercontent.com">
+      <data key="d0">service</data>
+      <data key="d1">Kho mã nguồn</data>
+      <data key="d2">62946</data>
+    </node>
+    <node id="ClickFix">
+      <data key="d0">family</data>
+    </node>
+    <node id="powershell">
+      <data key="d0">family</data>
+    </node>
+    <node id="Spambot.Kelihos">
+      <data key="d0">family</data>
+    </node>
+    <node id="duckdns.org">
+      <data key="d0">service</data>
+      <data key="d1">DNS động / tunnel</data>
+      <data key="d2">91</data>
+    </node>
+    <node id="AsyncRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="BoratRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="workers.dev">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">176</data>
+    </node>
+    <node id="PureLogsStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="stego">
+      <data key="d0">family</data>
+    </node>
+    <node id="cloudinary.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">19</data>
+    </node>
+    <node id="us.kg">
+      <data key="d0">service</data>
+      <data key="d1">DNS động / tunnel</data>
+      <data key="d2">16</data>
+    </node>
+    <node id="botnetdomain">
+      <data key="d0">family</data>
+    </node>
+    <node id="mirai">
+      <data key="d0">family</data>
+    </node>
+    <node id="vps-atlas101-us-kg">
+      <data key="d0">family</data>
+    </node>
+    <node id="bunnycdn.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="dcrat">
+      <data key="d0">family</data>
+    </node>
+    <node id="r2.dev">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">83</data>
+    </node>
+    <node id="RemcosRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="dropbox.com">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">208</data>
+    </node>
+    <node id="IRAHook">
+      <data key="d0">family</data>
+    </node>
+    <node id="vercel.app">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">40</data>
+    </node>
+    <node id="mamont">
+      <data key="d0">family</data>
+    </node>
+    <node id="discordapp.com">
+      <data key="d0">service</data>
+      <data key="d1">Nhắn tin / mạng xã hội</data>
+      <data key="d2">452</data>
+    </node>
+    <node id="macOS">
+      <data key="d0">family</data>
+    </node>
+    <node id="aliyuncs.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">40</data>
+    </node>
+    <node id="DCAgentRMM">
+      <data key="d0">family</data>
+    </node>
+    <node id="connectwise">
+      <data key="d0">family</data>
+    </node>
+    <node id="facebook">
+      <data key="d0">family</data>
+    </node>
+    <node id="rustystealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="vasya">
+      <data key="d0">family</data>
+    </node>
+    <node id="AgentTesla">
+      <data key="d0">family</data>
+    </node>
+    <node id="google.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">338</data>
+    </node>
+    <node id="GuLoader">
+      <data key="d0">family</data>
+    </node>
+    <node id="Encoded">
+      <data key="d0">family</data>
+    </node>
+    <node id="screenconnect.com">
+      <data key="d0">service</data>
+      <data key="d1">Công cụ lập trình / truy cập từ xa</data>
+      <data key="d2">33</data>
+    </node>
+    <node id="screenconnect">
+      <data key="d0">family</data>
+    </node>
+    <node id="github.com">
+      <data key="d0">service</data>
+      <data key="d1">Kho mã nguồn</data>
+      <data key="d2">57463</data>
+    </node>
+    <node id="catbox.moe">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">20</data>
+    </node>
+    <node id="MassLogger">
+      <data key="d0">family</data>
+    </node>
+    <node id="od.lk">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="opendrive.com">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">9</data>
+    </node>
+    <node id="cprapid.com">
+      <data key="d0">service</data>
+      <data key="d1">Hosting web / tạo website</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="malspam">
+      <data key="d0">family</data>
+    </node>
+    <node id="xworm">
+      <data key="d0">family</data>
+    </node>
+    <node id="EtherHiding">
+      <data key="d0">family</data>
+    </node>
+    <node id="volces.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="RdViewer">
+      <data key="d0">family</data>
+    </node>
+    <node id="SilverFox">
+      <data key="d0">family</data>
+    </node>
+    <node id="ValleyRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="msstore">
+      <data key="d0">family</data>
+    </node>
+    <node id="revoked-cert">
+      <data key="d0">family</data>
+    </node>
+    <node id="signed">
+      <data key="d0">family</data>
+    </node>
+    <node id="WailsLoader">
+      <data key="d0">family</data>
+    </node>
+    <node id="b-cdn.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="ACRStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="Vidar">
+      <data key="d0">family</data>
+    </node>
+    <node id="jsdelivr.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">8</data>
+    </node>
+    <node id="Arechclient2">
+      <data key="d0">family</data>
+    </node>
+    <node id="Stealc">
+      <data key="d0">family</data>
+    </node>
+    <node id="YT">
+      <data key="d0">family</data>
+    </node>
+    <node id="mediafire.com">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">74</data>
+    </node>
+    <node id="pw-deltaexecutor">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw- murderscript">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-fortnitehack">
+      <data key="d0">family</data>
+    </node>
+    <node id="MicroStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="lovable.app">
+      <data key="d0">service</data>
+      <data key="d1">Hosting web / tạo website</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="SilentNet">
+      <data key="d0">family</data>
+    </node>
+    <node id="AteraAgent">
+      <data key="d0">family</data>
+    </node>
+    <node id="pages.dev">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">21</data>
+    </node>
+    <node id="azurestaticapps.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="myqcloud.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">15</data>
+    </node>
+    <node id="donutloader">
+      <data key="d0">family</data>
+    </node>
+    <node id="googleapis.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="minecraft">
+      <data key="d0">family</data>
+    </node>
+    <node id="gofile.io">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="c2-monitor-auto">
+      <data key="d0">family</data>
+    </node>
+    <node id="WeedHack">
+      <data key="d0">family</data>
+    </node>
+    <node id="d52f85">
+      <data key="d0">family</data>
+    </node>
+    <node id="TerminalFix">
+      <data key="d0">family</data>
+    </node>
+    <node id="Formbook">
+      <data key="d0">family</data>
+    </node>
+    <node id="amazonaws.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">14</data>
+    </node>
+    <node id="android">
+      <data key="d0">family</data>
+    </node>
+    <node id="redis">
+      <data key="d0">family</data>
+    </node>
+    <node id="shell-script">
+      <data key="d0">family</data>
+    </node>
+    <node id="windows.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="quickfix">
+      <data key="d0">family</data>
+    </node>
+    <node id="gafgyt">
+      <data key="d0">family</data>
+    </node>
+    <node id="Async">
+      <data key="d0">family</data>
+    </node>
+    <node id="java">
+      <data key="d0">family</data>
+    </node>
+    <node id="DiscordInjection">
+      <data key="d0">family</data>
+    </node>
+    <node id="javascript">
+      <data key="d0">family</data>
+    </node>
+    <node id="RapidStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="HadesStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="HadeStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="CobaltStrike">
+      <data key="d0">family</data>
+    </node>
+    <node id="JumpCloudRMM">
+      <data key="d0">family</data>
+    </node>
+    <node id="webhook.site">
+      <data key="d0">service</data>
+      <data key="d1">Công cụ lập trình / truy cập từ xa</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="ActiveMQ">
+      <data key="d0">family</data>
+    </node>
+    <node id="discord stealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="DDR">
+      <data key="d0">family</data>
+    </node>
+    <node id="pub-43fc211373d547278dd3d5bd0b4d9dac-r2-dev">
+      <data key="d0">family</data>
+    </node>
+    <node id="krypton-client-online">
+      <data key="d0">family</data>
+    </node>
+    <node id="btw_stealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="spyware">
+      <data key="d0">family</data>
+    </node>
+    <node id="run.place">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="VIPKeylogger">
+      <data key="d0">family</data>
+    </node>
+    <node id="OverlordRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-crack">
+      <data key="d0">family</data>
+    </node>
+    <node id="mediafire">
+      <data key="d0">family</data>
+    </node>
+    <node id="remus">
+      <data key="d0">family</data>
+    </node>
+    <node id="eu.cc">
+      <data key="d0">service</data>
+      <data key="d1">DNS động / tunnel</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="cowrie">
+      <data key="d0">family</data>
+    </node>
+    <node id="honeypot">
+      <data key="d0">family</data>
+    </node>
+    <node id="uploadnow.io">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="pixeldrain.com">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="NyxStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="gitlab.com">
+      <data key="d0">service</data>
+      <data key="d1">Kho mã nguồn</data>
+      <data key="d2">893</data>
+    </node>
+    <node id="discordcdn">
+      <data key="d0">family</data>
+    </node>
+    <node id="ExaStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="LucidStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="discord-cdn">
+      <data key="d0">family</data>
+    </node>
+    <node id="imgix.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="CoinMiner">
+      <data key="d0">family</data>
+    </node>
+    <node id="encrypyted">
+      <data key="d0">family</data>
+    </node>
+    <node id="OverStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="vs extension">
+      <data key="d0">family</data>
+    </node>
+    <node id="hosting24.pl">
+      <data key="d0">service</data>
+      <data key="d1">Hosting web / tạo website</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="PhantomStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="MittkeeDropper">
+      <data key="d0">family</data>
+    </node>
+    <node id="shadowproject">
+      <data key="d0">family</data>
+    </node>
+    <node id="PythonStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="imagekit.io">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="rev-base64-loader">
+      <data key="d0">family</data>
+    </node>
+    <node id="sld.tw">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">11</data>
+    </node>
+    <node id="AsynxRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="quasar">
+      <data key="d0">family</data>
+    </node>
+    <node id="QuasarRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="github.io">
+      <data key="d0">service</data>
+      <data key="d1">Hosting web / tạo website</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="ContagiousInterview">
+      <data key="d0">family</data>
+    </node>
+    <node id="DPRK">
+      <data key="d0">family</data>
+    </node>
+    <node id="githook">
+      <data key="d0">family</data>
+    </node>
+    <node id="ufs.sh">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="base64-loader">
+      <data key="d0">family</data>
+    </node>
+    <node id="rmm">
+      <data key="d0">family</data>
+    </node>
+    <node id="supabase.co">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">20</data>
+    </node>
+    <node id="Phoenix Stealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="python">
+      <data key="d0">family</data>
+    </node>
+    <node id="upload.cc">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="LuaJIT-loader">
+      <data key="d0">family</data>
+    </node>
+    <node id="SmartLoader">
+      <data key="d0">family</data>
+    </node>
+    <node id="issue-attachment">
+      <data key="d0">family</data>
+    </node>
+    <node id="DLL-sideload">
+      <data key="d0">family</data>
+    </node>
+    <node id="WinGup">
+      <data key="d0">family</data>
+    </node>
+    <node id="badjoke">
+      <data key="d0">family</data>
+    </node>
+    <node id="nexe">
+      <data key="d0">family</data>
+    </node>
+    <node id="nodeJS">
+      <data key="d0">family</data>
+    </node>
+    <node id="dotnet">
+      <data key="d0">family</data>
+    </node>
+    <node id="umbralstealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="njRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="Script-Kiddie Python">
+      <data key="d0">family</data>
+    </node>
+    <node id="docsend.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="Dropbox">
+      <data key="d0">family</data>
+    </node>
+    <node id="MateFalls">
+      <data key="d0">family</data>
+    </node>
+    <node id="infostealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="ssh">
+      <data key="d0">family</data>
+    </node>
+    <node id="workupload.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="bridgeagent">
+      <data key="d0">family</data>
+    </node>
+    <node id="trycloudflare.com">
+      <data key="d0">service</data>
+      <data key="d1">DNS động / tunnel</data>
+      <data key="d2">41</data>
+    </node>
+    <node id="RCE">
+      <data key="d0">family</data>
+    </node>
+    <node id="Remote Code Execution">
+      <data key="d0">family</data>
+    </node>
+    <node id="SSRF">
+      <data key="d0">family</data>
+    </node>
+    <node id="xml">
+      <data key="d0">family</data>
+    </node>
+    <node id="CheatSheet">
+      <data key="d0">family</data>
+    </node>
+    <node id="LummaStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="gitlab">
+      <data key="d0">family</data>
+    </node>
+    <node id="BRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="SantaStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="Rhadamanthys">
+      <data key="d0">family</data>
+    </node>
+    <node id="ngrok-free.dev">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="docker">
+      <data key="d0">family</data>
+    </node>
+    <node id="filestackcontent.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="BeaverTail">
+      <data key="d0">family</data>
+    </node>
+    <node id="Password-protected">
+      <data key="d0">family</data>
+    </node>
+    <node id="ValetiStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="remcos">
+      <data key="d0">family</data>
+    </node>
+    <node id="975aecec988399717d32b105ecbd7d70">
+      <data key="d0">family</data>
+    </node>
+    <node id="npm">
+      <data key="d0">family</data>
+    </node>
+    <node id="trycloudflare">
+      <data key="d0">family</data>
+    </node>
+    <node id="EpsilonStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="ovh.net">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="korexnode">
+      <data key="d0">family</data>
+    </node>
+    <node id="BABADEDA">
+      <data key="d0">family</data>
+    </node>
+    <node id="bytenode">
+      <data key="d0">family</data>
+    </node>
+    <node id="Electron">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-game">
+      <data key="d0">family</data>
+    </node>
+    <node id="HADES">
+      <data key="d0">family</data>
+    </node>
+    <node id="golang">
+      <data key="d0">family</data>
+    </node>
+    <node id="funrat">
+      <data key="d0">family</data>
+    </node>
+    <node id="netlify.app">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">36</data>
+    </node>
+    <node id="pw-cs2hack">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw- 123123">
+      <data key="d0">family</data>
+    </node>
+    <node id="FakeGit">
+      <data key="d0">family</data>
+    </node>
+    <node id="luajit">
+      <data key="d0">family</data>
+    </node>
+    <node id="short.gy">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="VSCode">
+      <data key="d0">family</data>
+    </node>
+    <node id="npoint.io">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="pypi">
+      <data key="d0">family</data>
+    </node>
+    <node id="s.gy">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="jsonsilo.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="BlankGrabber">
+      <data key="d0">family</data>
+    </node>
+    <node id="lovable.cloud">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="KurdishMyth">
+      <data key="d0">family</data>
+    </node>
+    <node id="MythJs">
+      <data key="d0">family</data>
+    </node>
+    <node id="MythPrivate">
+      <data key="d0">family</data>
+    </node>
+    <node id="dropper-job">
+      <data key="d0">family</data>
+    </node>
+    <node id="Evil-Redirect">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-2626">
+      <data key="d0">family</data>
+    </node>
+    <node id="example.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="automated">
+      <data key="d0">family</data>
+    </node>
+    <node id="limewire.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="miner">
+      <data key="d0">family</data>
+    </node>
+    <node id="xmrig">
+      <data key="d0">family</data>
+    </node>
+    <node id="linktr.ee">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="upx">
+      <data key="d0">family</data>
+    </node>
+    <node id="fex.net">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="yandex.ru">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="PureHVC">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-kingsmenu">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-2026">
+      <data key="d0">family</data>
+    </node>
+    <node id="dropboxusercontent.com">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">24</data>
+    </node>
+    <node id="pw-1515">
+      <data key="d0">family</data>
+    </node>
+    <node id="BlankStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="9hits.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="iot">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-Nexus">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-4545">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-LunarV2">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-modded">
+      <data key="d0">family</data>
+    </node>
+    <node id="nsvps-soc">
+      <data key="d0">family</data>
+    </node>
+    <node id="surge.sh">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="webshell">
+      <data key="d0">family</data>
+    </node>
+    <node id="zero stealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="blankgr">
+      <data key="d0">family</data>
+    </node>
+    <node id="gate">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-kiddonsmodmenu">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-7896934791">
+      <data key="d0">family</data>
+    </node>
+    <node id="521048dd5a8917782e586ac60bc1eceb">
+      <data key="d0">family</data>
+    </node>
+    <node id="RemusStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="NWHStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="dchost.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="nsis">
+      <data key="d0">family</data>
+    </node>
+    <node id="roblox">
+      <data key="d0">family</data>
+    </node>
+    <node id="SalatStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="dll-sideloading">
+      <data key="d0">family</data>
+    </node>
+    <node id="discord-c2">
+      <data key="d0">family</data>
+    </node>
+    <node id="fabric-mod">
+      <data key="d0">family</data>
+    </node>
+    <node id="Action1">
+      <data key="d0">family</data>
+    </node>
+    <node id="PDF-link-phishing">
+      <data key="d0">family</data>
+    </node>
+    <node id="Action1RMM">
+      <data key="d0">family</data>
+    </node>
+    <node id="c9fb6dca12e42250d8dd37f6e159359f">
+      <data key="d0">family</data>
+    </node>
+    <node id="freight-lure">
+      <data key="d0">family</data>
+    </node>
+    <node id="zapret">
+      <data key="d0">family</data>
+    </node>
+    <node id="SheetRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-52515">
+      <data key="d0">family</data>
+    </node>
+    <node id="mypinata.cloud">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="adb">
+      <data key="d0">family</data>
+    </node>
+    <node id="SteamFix">
+      <data key="d0">family</data>
+    </node>
+    <node id="OBS">
+      <data key="d0">family</data>
+    </node>
+    <node id="ibb.co">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="carrier">
+      <data key="d0">family</data>
+    </node>
+    <node id="Quasar">
+      <data key="d0">family</data>
+    </node>
+    <node id="steganography">
+      <data key="d0">family</data>
+    </node>
+    <node id="PulsarRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="pastebin.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="deaddrop">
+      <data key="d0">family</data>
+    </node>
+    <node id="phishing">
+      <data key="d0">family</data>
+    </node>
+    <node id="r2">
+      <data key="d0">family</data>
+    </node>
+    <node id="frog.tw">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="LxBaseRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="tokenstealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="obfuscated">
+      <data key="d0">family</data>
+    </node>
+    <node id="COL">
+      <data key="d0">family</data>
+    </node>
+    <node id="modat">
+      <data key="d0">family</data>
+    </node>
+    <node id="0ff04a42627040e27400d79bc648eb10">
+      <data key="d0">family</data>
+    </node>
+    <node id="fleetdeck.io">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="abused">
+      <data key="d0">family</data>
+    </node>
+    <node id="FleetDeck">
+      <data key="d0">family</data>
+    </node>
+    <node id="RemoteAdmin">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-zicoroblox">
+      <data key="d0">family</data>
+    </node>
+    <node id="Roblox-campaign">
+      <data key="d0">family</data>
+    </node>
+    <node id="Grandoreiro">
+      <data key="d0">family</data>
+    </node>
+    <node id="SVG">
+      <data key="d0">family</data>
+    </node>
+    <node id="crypto">
+      <data key="d0">family</data>
+    </node>
+    <node id="PureRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="aokigahara">
+      <data key="d0">family</data>
+    </node>
+    <node id="dex">
+      <data key="d0">family</data>
+    </node>
+    <node id="toll-fraud">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-123123">
+      <data key="d0">family</data>
+    </node>
+    <node id="static-analysis">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-8866">
+      <data key="d0">family</data>
+    </node>
+    <node id="uguu.se">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="MoneroOcean">
+      <data key="d0">family</data>
+    </node>
+    <node id="Plex2Shell">
+      <data key="d0">family</data>
+    </node>
+    <node id="Fake Game">
+      <data key="d0">family</data>
+    </node>
+    <node id="44CaliberStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="2025">
+      <data key="d0">family</data>
+    </node>
+    <node id="PNG2SHELL">
+      <data key="d0">family</data>
+    </node>
+    <node id="rmm-staging">
+      <data key="d0">family</data>
+    </node>
+    <node id="winos">
+      <data key="d0">family</data>
+    </node>
+    <node id="DarkCloud">
+      <data key="d0">family</data>
+    </node>
+    <node id="wsh">
+      <data key="d0">family</data>
+    </node>
+    <node id="azure.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="EtherSnake">
+      <data key="d0">family</data>
+    </node>
+    <node id="AgenTesla">
+      <data key="d0">family</data>
+    </node>
+    <node id="RedLineStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="expiro">
+      <data key="d0">family</data>
+    </node>
+    <node id="agent">
+      <data key="d0">family</data>
+    </node>
+    <node id="Sonbokli">
+      <data key="d0">family</data>
+    </node>
+    <node id="Yephiler">
+      <data key="d0">family</data>
+    </node>
+    <node id="Neshta">
+      <data key="d0">family</data>
+    </node>
+    <node id="zarox">
+      <data key="d0">family</data>
+    </node>
+    <node id="nip.io">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="bcebos.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="sideload">
+      <data key="d0">family</data>
+    </node>
+    <node id="WhatsApp">
+      <data key="d0">family</data>
+    </node>
+    <node id="vercel-storage.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="dline.com.tr">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="githack.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">5</data>
+    </node>
+    <node id="FamousChollima">
+      <data key="d0">family</data>
+    </node>
+    <node id="web">
+      <data key="d0">family</data>
+    </node>
+    <node id="github-release">
+      <data key="d0">family</data>
+    </node>
+    <node id="malware-distribution">
+      <data key="d0">family</data>
+    </node>
+    <node id="fun">
+      <data key="d0">family</data>
+    </node>
+    <node id="Password: 1231">
+      <data key="d0">family</data>
+    </node>
+    <node id="Cybercrime">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-RevixCheat">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-priemnik">
+      <data key="d0">family</data>
+    </node>
+    <node id="in.net">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="ZigClipper">
+      <data key="d0">family</data>
+    </node>
+    <node id="ArechClient">
+      <data key="d0">family</data>
+    </node>
+    <node id="secureserver.net">
+      <data key="d0">service</data>
+      <data key="d1">Hosting web / tạo website</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="Astaroth">
+      <data key="d0">family</data>
+    </node>
+    <node id="Guildma">
+      <data key="d0">family</data>
+    </node>
+    <node id="boxd.sh">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="fake-driver-booster">
+      <data key="d0">family</data>
+    </node>
+    <node id="Khalesi">
+      <data key="d0">family</data>
+    </node>
+    <node id="KPOTStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw- 3333">
+      <data key="d0">family</data>
+    </node>
+    <node id="coruna">
+      <data key="d0">family</data>
+    </node>
+    <node id="darksword">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-8888">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-8847817438">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-fortnite">
+      <data key="d0">family</data>
+    </node>
+    <node id="vscode-tasks">
+      <data key="d0">family</data>
+    </node>
+    <node id="Draftor">
+      <data key="d0">family</data>
+    </node>
+    <node id="defx-loader">
+      <data key="d0">family</data>
+    </node>
+    <node id="ashenova.com">
+      <data key="d0">family</data>
+    </node>
+    <node id="rapidontops">
+      <data key="d0">family</data>
+    </node>
+    <node id="OtterCookie">
+      <data key="d0">family</data>
+    </node>
+    <node id="MopsStealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="ovh.us">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="fake-installer">
+      <data key="d0">family</data>
+    </node>
+    <node id="RemcoRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="huaweicloud.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="compromised">
+      <data key="d0">family</data>
+    </node>
+    <node id="supplychain">
+      <data key="d0">family</data>
+    </node>
+    <node id="tarball">
+      <data key="d0">family</data>
+    </node>
+    <node id="tiiny.site">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="fake-interview">
+      <data key="d0">family</data>
+    </node>
+    <node id="2026">
+      <data key="d0">family</data>
+    </node>
+    <node id="IOS">
+      <data key="d0">family</data>
+    </node>
+    <node id="cloudflarestorage.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="cracked-software">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-tradingview">
+      <data key="d0">family</data>
+    </node>
+    <node id="windows">
+      <data key="d0">family</data>
+    </node>
+    <node id="hf-mirror.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="Fun-stealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="Pass: 1231">
+      <data key="d0">family</data>
+    </node>
+    <node id="Go">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-pdf">
+      <data key="d0">family</data>
+    </node>
+    <node id="Gh0stRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="pone.rs">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="pw-RobRun2026">
+      <data key="d0">family</data>
+    </node>
+    <node id="xmr">
+      <data key="d0">family</data>
+    </node>
+    <node id="hVNC">
+      <data key="d0">family</data>
+    </node>
+    <node id="ens">
+      <data key="d0">family</data>
+    </node>
+    <node id="sslip.io">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">3</data>
+    </node>
+    <node id="chrome">
+      <data key="d0">family</data>
+    </node>
+    <node id="extension">
+      <data key="d0">family</data>
+    </node>
+    <node id="pixeldrain">
+      <data key="d0">family</data>
+    </node>
+    <node id="fakeapp">
+      <data key="d0">family</data>
+    </node>
+    <node id="cloudfront.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="dpvps.com.au">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="compromised-site">
+      <data key="d0">family</data>
+    </node>
+    <node id="ES">
+      <data key="d0">family</data>
+    </node>
+    <node id="PT">
+      <data key="d0">family</data>
+    </node>
+    <node id="myfilebase.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="DEVBOX">
+      <data key="d0">family</data>
+    </node>
+    <node id="DEVPOPPER">
+      <data key="d0">family</data>
+    </node>
+    <node id="TxDataHiding">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-deepseek">
+      <data key="d0">family</data>
+    </node>
+    <node id="yogi">
+      <data key="d0">family</data>
+    </node>
+    <node id="skyblock">
+      <data key="d0">family</data>
+    </node>
+    <node id="token-stealer">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-123">
+      <data key="d0">family</data>
+    </node>
+    <node id="quic">
+      <data key="d0">family</data>
+    </node>
+    <node id="rust">
+      <data key="d0">family</data>
+    </node>
+    <node id="salat">
+      <data key="d0">family</data>
+    </node>
+    <node id="webrat">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-crimsonmods">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-2027">
+      <data key="d0">family</data>
+    </node>
+    <node id="ConnectWise">
+      <data key="d0">family</data>
+    </node>
+    <node id="ALFA">
+      <data key="d0">family</data>
+    </node>
+    <node id="pages-dev">
+      <data key="d0">family</data>
+    </node>
+    <node id="crypto-campaign">
+      <data key="d0">family</data>
+    </node>
+    <node id="badpack">
+      <data key="d0">family</data>
+    </node>
+    <node id="banker">
+      <data key="d0">family</data>
+    </node>
+    <node id="VideoDPS">
+      <data key="d0">family</data>
+    </node>
+    <node id="helper">
+      <data key="d0">family</data>
+    </node>
+    <node id="launcher">
+      <data key="d0">family</data>
+    </node>
+    <node id="EtherRAT">
+      <data key="d0">family</data>
+    </node>
+    <node id="cloudzy">
+      <data key="d0">family</data>
+    </node>
+    <node id="github-pages">
+      <data key="d0">family</data>
+    </node>
+    <node id="gta6">
+      <data key="d0">family</data>
+    </node>
+    <node id="pw-1234">
+      <data key="d0">family</data>
+    </node>
+    <node id="node-red">
+      <data key="d0">family</data>
+    </node>
+    <node id="2048">
+      <data key="d0">family</data>
+    </node>
+    <node id="web-exploit">
+      <data key="d0">family</data>
+    </node>
+    <node id="dns.army">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="jsonbin.io">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="digitaloceanspaces.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="docusign">
+      <data key="d0">family</data>
+    </node>
+    <node id="dpdns.org">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="gb.net">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">2</data>
+    </node>
+    <node id="kitwatch">
+      <data key="d0">family</data>
+    </node>
+    <node id="td-agent">
+      <data key="d0">family</data>
+    </node>
+    <node id="test">
+      <data key="d0">family</data>
+    </node>
+    <node id="playinkborn.pages.dev">
+      <data key="d0">family</data>
+    </node>
+    <node id="unoworldplay.com">
+      <data key="d0">family</data>
+    </node>
+    <node id="cinephileo.com">
+      <data key="d0">family</data>
+    </node>
+    <node id="unconfirmed">
+      <data key="d0">family</data>
+    </node>
+    <node id="copyright-lure">
+      <data key="d0">family</data>
+    </node>
+    <node id="FakeCaptcha">
+      <data key="d0">family</data>
+    </node>
+    <node id="arachnec2">
+      <data key="d0">family</data>
+    </node>
+    <node id="FakeAdobe">
+      <data key="d0">family</data>
+    </node>
+    <node id="peakminer">
+      <data key="d0">family</data>
+    </node>
+    <node id="x8664">
+      <data key="d0">family</data>
+    </node>
+    <node id="1515">
+      <data key="d0">family</data>
+    </node>
+    <node id="ghostx">
+      <data key="d0">family</data>
+    </node>
+    <node id="mparivahan">
+      <data key="d0">family</data>
+    </node>
+    <node id="lumeryngame.com">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-repo">
+      <data key="d0">family</data>
+    </node>
+    <node id="cheat">
+      <data key="d0">family</data>
+    </node>
+    <node id="pass-2026">
+      <data key="d0">family</data>
+    </node>
+    <node id="vm-evasion">
+      <data key="d0">family</data>
+    </node>
+    <node id="filecr.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="Unknown Webinject">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-wallet">
+      <data key="d0">family</data>
+    </node>
+    <node id="FeatherWallet">
+      <data key="d0">family</data>
+    </node>
+    <node id="monero">
+      <data key="d0">family</data>
+    </node>
+    <node id="TDGate">
+      <data key="d0">family</data>
+    </node>
+    <node id="shaderzone.org">
+      <data key="d0">family</data>
+    </node>
+    <node id="www.dropbox.com">
+      <data key="d0">family</data>
+    </node>
+    <node id="yuligames.pages.dev">
+      <data key="d0">family</data>
+    </node>
+    <node id="CakeWallet">
+      <data key="d0">family</data>
+    </node>
+    <node id="Wacatac">
+      <data key="d0">family</data>
+    </node>
+    <node id="clipbanker">
+      <data key="d0">family</data>
+    </node>
+    <node id="fake-AnyDesk">
+      <data key="d0">family</data>
+    </node>
+    <node id="crypto-drainer-lure">
+      <data key="d0">family</data>
+    </node>
+    <node id="uno-social.com">
+      <data key="d0">family</data>
+    </node>
+    <node id="APT36">
+      <data key="d0">family</data>
+    </node>
+    <node id="telemetry-agent">
+      <data key="d0">family</data>
+    </node>
+    <node id="TransparentTribe">
+      <data key="d0">family</data>
+    </node>
+    <node id="Gofile">
+      <data key="d0">family</data>
+    </node>
+    <node id="1337.cx">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="filebase.io">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">7</data>
+    </node>
+    <node id="pinata.cloud">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">6</data>
+    </node>
+    <node id="grabify.link">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="lumibricks.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="backblazeb2.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="azionedge.net">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="bitbucket.org">
+      <data key="d0">service</data>
+      <data key="d1">Kho mã nguồn</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="megawrzuta.pl">
+      <data key="d0">service</data>
+      <data key="d1">Chia sẻ tệp</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="forgejo.org">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="aryzap.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="pipedream.net">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="busybox.net">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="discordapp.net">
+      <data key="d0">service</data>
+      <data key="d1">Nhắn tin / mạng xã hội</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="discord.com">
+      <data key="d0">service</data>
+      <data key="d1">Nhắn tin / mạng xã hội</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="tnkjmec.com">
+      <data key="d0">service</data>
+      <data key="d1">Khác (chưa phân loại)</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="colocrossing.com">
+      <data key="d0">service</data>
+      <data key="d1">Hosting web / tạo website</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="codeberg.org">
+      <data key="d0">service</data>
+      <data key="d1">Kho mã nguồn</data>
+      <data key="d2">1</data>
+    </node>
+    <node id="wixmp.com">
+      <data key="d0">service</data>
+      <data key="d1">Cloud / CDN / lưu trữ đối tượng</data>
+      <data key="d2">1</data>
+    </node>
+    <edge source="githubusercontent.com" target="ClickFix">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="githubusercontent.com" target="powershell">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="githubusercontent.com" target="Spambot.Kelihos">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="githubusercontent.com" target="msstore">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="revoked-cert">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="signed">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="WailsLoader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="ACRStealer">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="githubusercontent.com" target="Vidar">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="githubusercontent.com" target="minecraft">
+      <data key="d3">21</data>
+    </edge>
+    <edge source="githubusercontent.com" target="SilentNet">
+      <data key="d3">40</data>
+    </edge>
+    <edge source="githubusercontent.com" target="DiscordInjection">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="javascript">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="RapidStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="MittkeeDropper">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="githubusercontent.com" target="AsynxRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="AsyncRAT">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="githubusercontent.com" target="Phoenix Stealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="python">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="LuaJIT-loader">
+      <data key="d3">12206</data>
+    </edge>
+    <edge source="githubusercontent.com" target="SmartLoader">
+      <data key="d3">45102</data>
+    </edge>
+    <edge source="githubusercontent.com" target="Encoded">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="githubusercontent.com" target="rev-base64-loader">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="githubusercontent.com" target="RemcosRAT">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="githubusercontent.com" target="CheatSheet">
+      <data key="d3">752</data>
+    </edge>
+    <edge source="githubusercontent.com" target="rustystealer">
+      <data key="d3">656</data>
+    </edge>
+    <edge source="githubusercontent.com" target="LummaStealer">
+      <data key="d3">103</data>
+    </edge>
+    <edge source="githubusercontent.com" target="BRAT">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="githubusercontent.com" target="Rhadamanthys">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="githubusercontent.com" target="975aecec988399717d32b105ecbd7d70">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="remcos">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="githubusercontent.com" target="FakeGit">
+      <data key="d3">612</data>
+    </edge>
+    <edge source="githubusercontent.com" target="luajit">
+      <data key="d3">617</data>
+    </edge>
+    <edge source="githubusercontent.com" target="Stealc">
+      <data key="d3">614</data>
+    </edge>
+    <edge source="githubusercontent.com" target="android">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="githubusercontent.com" target="tokenstealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="obfuscated">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="githubusercontent.com" target="COL">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="SalatStealer">
+      <data key="d3">10442</data>
+    </edge>
+    <edge source="githubusercontent.com" target="zapret">
+      <data key="d3">8806</data>
+    </edge>
+    <edge source="githubusercontent.com" target="xworm">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="githubusercontent.com" target="QuasarRAT">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="githubusercontent.com" target="ContagiousInterview">
+      <data key="d3">63</data>
+    </edge>
+    <edge source="githubusercontent.com" target="DPRK">
+      <data key="d3">63</data>
+    </edge>
+    <edge source="githubusercontent.com" target="CoinMiner">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="githubusercontent.com" target="OtterCookie">
+      <data key="d3">24</data>
+    </edge>
+    <edge source="githubusercontent.com" target="njRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="docker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="ssh">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="githubusercontent.com" target="DEVBOX">
+      <data key="d3">631</data>
+    </edge>
+    <edge source="githubusercontent.com" target="VSCode">
+      <data key="d3">4287</data>
+    </edge>
+    <edge source="githubusercontent.com" target="DEVPOPPER">
+      <data key="d3">1609</data>
+    </edge>
+    <edge source="githubusercontent.com" target="TxDataHiding">
+      <data key="d3">1841</data>
+    </edge>
+    <edge source="githubusercontent.com" target="MopsStealer">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="githubusercontent.com" target="BlankGrabber">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="node-red">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="dcrat">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="githubusercontent.com" target="dll-sideloading">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="ClickFix" target="jsdelivr.net">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="ClickFix" target="github.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="ClickFix" target="filestackcontent.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ClickFix" target="r2.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ClickFix" target="vercel.app">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ClickFix" target="githack.com">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="ClickFix" target="sslip.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ClickFix" target="gb.net">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="ClickFix" target="vercel-storage.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ClickFix" target="pages.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="duckdns.org">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="jsdelivr.net">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="powershell" target="run.place">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="hosting24.pl">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="trycloudflare.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="workers.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="googleapis.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="powershell" target="github.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="powershell" target="gitlab.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="duckdns.org" target="AsyncRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="duckdns.org" target="BoratRAT">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="duckdns.org" target="botnetdomain">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="duckdns.org" target="mirai">
+      <data key="d3">42</data>
+    </edge>
+    <edge source="duckdns.org" target="gafgyt">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="duckdns.org" target="discord stealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="duckdns.org" target="java">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="duckdns.org" target="modat">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="duckdns.org" target="cowrie">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="duckdns.org" target="honeypot">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="duckdns.org" target="web-exploit">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="duckdns.org" target="android">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="duckdns.org" target="banker">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="duckdns.org" target="ghostx">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="duckdns.org" target="mparivahan">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="AsyncRAT" target="myqcloud.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="AsyncRAT" target="github.com">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="AsyncRAT" target="workers.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="AsyncRAT" target="mediafire.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="PureLogsStealer">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="workers.dev" target="stego">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="workers.dev" target="RemcosRAT">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="workers.dev" target="macOS">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="workers.dev" target="MassLogger">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="workers.dev" target="AgentTesla">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="workers.dev" target="MicroStealer">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="workers.dev" target="minecraft">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="workers.dev" target="SilentNet">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="workers.dev" target="xworm">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="workers.dev" target="java">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="workers.dev" target="Encoded">
+      <data key="d3">69</data>
+    </edge>
+    <edge source="workers.dev" target="vs extension">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="PhantomStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="shadowproject">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="workers.dev" target="PythonStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="Formbook">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="workers.dev" target="rev-base64-loader">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="workers.dev" target="remcos">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="EtherHiding">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="freight-lure">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="nodeJS">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="PureRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="static-analysis">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="DarkCloud">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="workers.dev" target="LxBaseRAT">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="workers.dev" target="Gh0stRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="SilverFox">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="rust">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="honeypot">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="workers.dev" target="shell-script">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="PureLogsStealer" target="cloudinary.com">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="PureLogsStealer" target="imgix.net">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stego" target="cloudinary.com">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="stego" target="r2.dev">
+      <data key="d3">32</data>
+    </edge>
+    <edge source="stego" target="opendrive.com">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="stego" target="od.lk">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="stego" target="b-cdn.net">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="stego" target="googleapis.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="stego" target="imgix.net">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="stego" target="hosting24.pl">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="stego" target="upload.cc">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="stego" target="ibb.co">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="stego" target="pone.rs">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cloudinary.com" target="RemcosRAT">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="us.kg" target="botnetdomain">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="us.kg" target="mirai">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="us.kg" target="vps-atlas101-us-kg">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="us.kg" target="cowrie">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="us.kg" target="honeypot">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="us.kg" target="nsvps-soc">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mirai" target="eu.cc">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mirai" target="sld.tw">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="mirai" target="9hits.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mirai" target="r2.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mirai" target="gitlab.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mirai" target="catbox.moe">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mirai" target="nip.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="bunnycdn.com" target="dcrat">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dcrat" target="gitlab.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="RemcosRAT">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="r2.dev" target="connectwise">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="r2.dev" target="AgentTesla">
+      <data key="d3">30</data>
+    </edge>
+    <edge source="r2.dev" target="Arechclient2">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="r2.dev" target="AteraAgent">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="xworm">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="r2.dev" target="DDR">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="pub-43fc211373d547278dd3d5bd0b4d9dac-r2-dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="Evil-Redirect">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="docker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="ssh">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="r2.dev" target="r2">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="rmm">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="r2.dev" target="SilverFox">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="r2.dev" target="ValleyRAT">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="r2.dev" target="screenconnect">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="r2.dev" target="IRAHook">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="ConnectWise">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="r2.dev" target="CoinMiner">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="r2.dev" target="td-agent">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="r2.dev" target="fake-wallet">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="FeatherWallet">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="monero">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2.dev" target="TDGate">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="RemcosRAT" target="discordapp.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="RemcosRAT" target="google.com">
+      <data key="d3">261</data>
+    </edge>
+    <edge source="RemcosRAT" target="od.lk">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="RemcosRAT" target="opendrive.com">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="RemcosRAT" target="b-cdn.net">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="RemcosRAT" target="hosting24.pl">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="RemcosRAT" target="ufs.sh">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="RemcosRAT" target="googleapis.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="RemcosRAT" target="upload.cc">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="RemcosRAT" target="github.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="RemcosRAT" target="catbox.moe">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="RemcosRAT" target="myfilebase.com">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="dropbox.com" target="IRAHook">
+      <data key="d3">149</data>
+    </edge>
+    <edge source="dropbox.com" target="facebook">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="rustystealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="vasya">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="EtherHiding">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="dropbox.com" target="Stealc">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="YT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="java">
+      <data key="d3">48</data>
+    </edge>
+    <edge source="dropbox.com" target="HadesStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="HadeStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="krypton-client-online">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="btw_stealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="spyware">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="NyxStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="ExaStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="LucidStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="OverStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="SilentNet">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="ContagiousInterview">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="DPRK">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="githook">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="Dropbox">
+      <data key="d3">33</data>
+    </edge>
+    <edge source="dropbox.com" target="MateFalls">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="infostealer">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="dropbox.com" target="bytenode">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="Electron">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="dropbox.com" target="fake-game">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="HADES">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="KurdishMyth">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="MythJs">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="MythPrivate">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="discord-c2">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="fabric-mod">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="minecraft">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="dropbox.com" target="Fake Game">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="MicroStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="nsis">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="zarox">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="fun">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="Password: 1231">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="ashenova.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="nodeJS">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="phishing">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="dropbox.com" target="rapidontops">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="RapidStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="Fun-stealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="Pass: 1231">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="hVNC">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="ens">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="dropbox.com" target="2025">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="Password-protected">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="kitwatch">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="dropbox.com" target="pages.dev">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="dropbox.com" target="1515">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="dropbox.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="www.dropbox.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="dropboxusercontent.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropbox.com" target="unoworldplay.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dropbox.com" target="playinkborn.pages.dev">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dropbox.com" target="lumeryngame.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="yuligames.pages.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="uno-social.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="APT36">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="Go">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="LummaStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="telemetry-agent">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropbox.com" target="TransparentTribe">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="IRAHook" target="github.com">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="IRAHook" target="uploadnow.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="IRAHook" target="discordapp.com">
+      <data key="d3">346</data>
+    </edge>
+    <edge source="IRAHook" target="pixeldrain.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="IRAHook" target="mediafire.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="IRAHook" target="docsend.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="IRAHook" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="IRAHook" target="dropboxusercontent.com">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="IRAHook" target="pages.dev">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="vercel.app" target="mamont">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="vercel.app" target="ContagiousInterview">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="vercel.app" target="DPRK">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="vercel.app" target="githook">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="vercel.app" target="BeaverTail">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="vercel.app" target="SilentNet">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="vercel.app" target="npm">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="vercel.app" target="Action1">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="vercel.app" target="PDF-link-phishing">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="vercel.app" target="rmm">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="vercel.app" target="Action1RMM">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="vercel.app" target="minecraft">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="vercel.app" target="FamousChollima">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="vercel.app" target="vscode-tasks">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="discordapp.com" target="discordcdn">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="minecraft">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="discordapp.com" target="SilentNet">
+      <data key="d3">96</data>
+    </edge>
+    <edge source="discordapp.com" target="discord-cdn">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="BlankGrabber">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="funrat">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="discordapp.com" target="java">
+      <data key="d3">18</data>
+    </edge>
+    <edge source="discordapp.com" target="ens">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="discordapp.com" target="EtherHiding">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="discordapp.com" target="quic">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="rust">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="salat">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="upx">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="discordapp.com" target="webrat">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="aliyuncs.com" target="DCAgentRMM">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="aliyuncs.com" target="SilverFox">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="aliyuncs.com" target="ValleyRAT">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="aliyuncs.com" target="android">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="aliyuncs.com" target="dex">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="aliyuncs.com" target="toll-fraud">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="aliyuncs.com" target="Cybercrime">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="aliyuncs.com" target="fake-deepseek">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="aliyuncs.com" target="yogi">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="connectwise" target="screenconnect.com">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="connectwise" target="github.com">
+      <data key="d3">34</data>
+    </edge>
+    <edge source="connectwise" target="cprapid.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="pages.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="azurestaticapps.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="filestackcontent.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="dline.com.tr">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="amazonaws.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="connectwise" target="pixeldrain.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="mypinata.cloud">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="connectwise" target="trycloudflare.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="rustystealer" target="gitlab.com">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="rustystealer" target="github.com">
+      <data key="d3">53</data>
+    </edge>
+    <edge source="rustystealer" target="supabase.co">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="AgentTesla" target="googleapis.com">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="AgentTesla" target="google.com">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="google.com" target="GuLoader">
+      <data key="d3">324</data>
+    </edge>
+    <edge source="google.com" target="Encoded">
+      <data key="d3">170</data>
+    </edge>
+    <edge source="google.com" target="encrypyted">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="google.com" target="SilentNet">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="google.com" target="pw- 123123">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="google.com" target="PhantomStealer">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="google.com" target="RemcoRAT">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="google.com" target="Formbook">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="GuLoader" target="dchost.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Encoded" target="ufs.sh">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Encoded" target="googleapis.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Encoded" target="github.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Encoded" target="frog.tw">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Encoded" target="myfilebase.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="screenconnect.com" target="screenconnect">
+      <data key="d3">23</data>
+    </edge>
+    <edge source="screenconnect.com" target="fake-pdf">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="screenconnect.com" target="rmm">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="screenconnect" target="cprapid.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="screenconnect" target="github.com">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="screenconnect" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="screenconnect" target="amazonaws.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="screenconnect" target="pixeldrain.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="screenconnect" target="mypinata.cloud">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="screenconnect" target="trycloudflare.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="d52f85">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="github.com" target="xworm">
+      <data key="d3">11</data>
+    </edge>
+    <edge source="github.com" target="OverlordRAT">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="github.com" target="minecraft">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="github.com" target="SilentNet">
+      <data key="d3">48</data>
+    </edge>
+    <edge source="github.com" target="CoinMiner">
+      <data key="d3">10</data>
+    </edge>
+    <edge source="github.com" target="quasar">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="QuasarRAT">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="github.com" target="rmm">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="LuaJIT-loader">
+      <data key="d3">1563</data>
+    </edge>
+    <edge source="github.com" target="SmartLoader">
+      <data key="d3">9348</data>
+    </edge>
+    <edge source="github.com" target="issue-attachment">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="github.com" target="DLL-sideload">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="WinGup">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="badjoke">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="nexe">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="github.com" target="nodeJS">
+      <data key="d3">8</data>
+    </edge>
+    <edge source="github.com" target="dotnet">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="umbralstealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="njRAT">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="github.com" target="Script-Kiddie Python">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="python">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="ssh">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="github.com" target="rev-base64-loader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="RCE">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="Remote Code Execution">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="SSRF">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="xml">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="CheatSheet">
+      <data key="d3">56</data>
+    </edge>
+    <edge source="github.com" target="LummaStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="BABADEDA">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="dropper-job">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="BlankGrabber">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="github.com" target="BlankStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="blankgr">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="Stealc">
+      <data key="d3">27</data>
+    </edge>
+    <edge source="github.com" target="roblox">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="github.com" target="SalatStealer">
+      <data key="d3">24336</data>
+    </edge>
+    <edge source="github.com" target="dll-sideloading">
+      <data key="d3">84</data>
+    </edge>
+    <edge source="github.com" target="zapret">
+      <data key="d3">40302</data>
+    </edge>
+    <edge source="github.com" target="FakeGit">
+      <data key="d3">2065</data>
+    </edge>
+    <edge source="github.com" target="SheetRAT">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="SteamFix">
+      <data key="d3">398</data>
+    </edge>
+    <edge source="github.com" target="OBS">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="phishing">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="0ff04a42627040e27400d79bc648eb10">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="pw-zicoroblox">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="Roblox-campaign">
+      <data key="d3">26</data>
+    </edge>
+    <edge source="github.com" target="SVG">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="github.com" target="crypto">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="remcos">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="44CaliberStealer">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="github.com" target="Rhadamanthys">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="RedLineStealer">
+      <data key="d3">17</data>
+    </edge>
+    <edge source="github.com" target="expiro">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="Neshta">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="docker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="github-release">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="malware-distribution">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="fake-driver-booster">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="Khalesi">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="KPOTStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="pw-2026">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="Draftor">
+      <data key="d3">179</data>
+    </edge>
+    <edge source="github.com" target="defx-loader">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="github.com" target="MopsStealer">
+      <data key="d3">68</data>
+    </edge>
+    <edge source="github.com" target="fake-installer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="2026">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="github.com" target="Password-protected">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="github.com" target="Go">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="github.com" target="miner">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="skyblock">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="token-stealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="crypto-campaign">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="github.com" target="helper">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="launcher">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="xmrig">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="cloudzy">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="github-pages">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="gta6">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="infostealer">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="github.com" target="2048">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="luajit">
+      <data key="d3">379</data>
+    </edge>
+    <edge source="github.com" target="unconfirmed">
+      <data key="d3">28</data>
+    </edge>
+    <edge source="github.com" target="Electron">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="rust">
+      <data key="d3">22</data>
+    </edge>
+    <edge source="github.com" target="fake-repo">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="cheat">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="github.com" target="pass-2026">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="vm-evasion">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="CakeWallet">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="fake-wallet">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="monero">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="Wacatac">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="clipbanker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.com" target="fake-AnyDesk">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.com" target="crypto-drainer-lure">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="catbox.moe" target="MassLogger">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="catbox.moe" target="xworm">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="catbox.moe" target="redis">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="catbox.moe" target="shell-script">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="catbox.moe" target="CoinMiner">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="catbox.moe" target="MoneroOcean">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="catbox.moe" target="Plex2Shell">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="catbox.moe" target="xmrig">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="cprapid.com" target="malspam">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="xworm" target="imagekit.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="EtherHiding" target="pixeldrain.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="volces.com" target="RdViewer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="volces.com" target="SilverFox">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="volces.com" target="ValleyRAT">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="SilverFox" target="myqcloud.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="ValleyRAT" target="myqcloud.com">
+      <data key="d3">6</data>
+    </edge>
+    <edge source="msstore" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="revoked-cert" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="signed" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="WailsLoader" target="b-cdn.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="b-cdn.net" target="rmm">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="b-cdn.net" target="kitwatch">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="b-cdn.net" target="phishing">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="b-cdn.net" target="shaderzone.org">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="ACRStealer" target="jsdelivr.net">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="Vidar" target="gitlab.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="jsdelivr.net" target="TerminalFix">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="jsdelivr.net" target="redis">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="jsdelivr.net" target="javascript">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-deltaexecutor">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mediafire.com" target="pw- murderscript">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-fortnitehack">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="fake-crack">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="mediafire">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="remus">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="Password-protected">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="mediafire.com" target="ValetiStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-cs2hack">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-2626">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-kingsmenu">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-2026">
+      <data key="d3">7</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-4545">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-LunarV2">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-modded">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="gate">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-kiddonsmodmenu">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-7896934791">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-52515">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mediafire.com" target="Grandoreiro">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-123123">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-8866">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="2025">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mediafire.com" target="minecraft">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="SilentNet">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-RevixCheat">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-priemnik">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw- 3333">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-8888">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-8847817438">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-fortnite">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-RobRun2026">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mediafire.com" target="ES">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="PT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-123">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-crimsonmods">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-2027">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="pw-1234">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mediafire.com" target="Electron">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="lovable.app" target="SilentNet">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="lovable.app" target="minecraft">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="lovable.app" target="WeedHack">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="lovable.app" target="zero stealer">
+      <data key="d3">9</data>
+    </edge>
+    <edge source="SilentNet" target="pages.dev">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="SilentNet" target="github.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="SilentNet" target="supabase.co">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="SilentNet" target="workupload.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="SilentNet" target="netlify.app">
+      <data key="d3">31</data>
+    </edge>
+    <edge source="SilentNet" target="lovable.cloud">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="SilentNet" target="dropboxusercontent.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="SilentNet" target="vercel-storage.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="SilentNet" target="ovh.us">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="SilentNet" target="gofile.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="minecraft">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="pages.dev" target="java">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="pages.dev" target="npm">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="docker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="ssh">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="Electron">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="pages.dev" target="ALFA">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="pages-dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="webshell">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="badpack">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="banker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="VideoDPS">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pages.dev" target="dropboxusercontent.com">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="pages.dev" target="copyright-lure">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="pages.dev" target="FakeCaptcha">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="myqcloud.com" target="donutloader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="Async">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="ActiveMQ">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="myqcloud.com" target="PNG2SHELL">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="rmm-staging">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="winos">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="agent">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="Sonbokli">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="myqcloud.com" target="Yephiler">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="googleapis.com" target="Formbook">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="googleapis.com" target="rev-base64-loader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="googleapis.com" target="base64-loader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="googleapis.com" target="AgenTesla">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="minecraft" target="pixeldrain.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gofile.io" target="c2-monitor-auto">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gofile.io" target="Gofile">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gofile.io" target="java">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Formbook" target="myfilebase.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="android">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="CobaltStrike">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="JumpCloudRMM">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="rmm">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="amazonaws.com" target="IOS">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="amazonaws.com" target="docker">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="amazonaws.com" target="ssh">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="amazonaws.com" target="crypto">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="amazonaws.com" target="fakeapp">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="amazonaws.com" target="CoinMiner">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="peakminer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="upx">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="amazonaws.com" target="x8664">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="android" target="mypinata.cloud">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="windows.net" target="quickfix">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gafgyt" target="1337.cx">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="java" target="netlify.app">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="java" target="pixeldrain.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="java" target="dropboxusercontent.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="javascript" target="vercel-storage.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="webhook.site" target="ActiveMQ">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="run.place" target="VIPKeylogger">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="eu.cc" target="cowrie">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="eu.cc" target="honeypot">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="eu.cc" target="coruna">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="eu.cc" target="darksword">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cowrie" target="example.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cowrie" target="trycloudflare.com">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="cowrie" target="dpdns.org">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="honeypot" target="example.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="honeypot" target="9hits.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="honeypot" target="surge.sh">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="honeypot" target="mypinata.cloud">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="honeypot" target="sslip.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="honeypot" target="dns.army">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="honeypot" target="trycloudflare.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="pixeldrain.com" target="ens">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pixeldrain.com" target="pixeldrain">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pixeldrain.com" target="rmm">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="NyxStealer" target="gitlab.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gitlab.com" target="CheatSheet">
+      <data key="d3">679</data>
+    </edge>
+    <edge source="gitlab.com" target="gitlab">
+      <data key="d3">855</data>
+    </edge>
+    <edge source="gitlab.com" target="CoinMiner">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="gitlab.com" target="SantaStealer">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="gitlab.com" target="BRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gitlab.com" target="ssh">
+      <data key="d3">25</data>
+    </edge>
+    <edge source="gitlab.com" target="docker">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="gitlab.com" target="521048dd5a8917782e586ac60bc1eceb">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="gitlab.com" target="RemusStealer">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="gitlab.com" target="NWHStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="gitlab.com" target="SalatStealer">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="gitlab.com" target="c9fb6dca12e42250d8dd37f6e159359f">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="gitlab.com" target="LummaStealer">
+      <data key="d3">166</data>
+    </edge>
+    <edge source="gitlab.com" target="arachnec2">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="imgix.net" target="LxBaseRAT">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="CoinMiner" target="uguu.se">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="CoinMiner" target="dpvps.com.au">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="imagekit.io" target="rev-base64-loader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="rev-base64-loader" target="frog.tw">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="rev-base64-loader" target="myfilebase.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="github.io" target="bridgeagent">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="github.io" target="cloudzy">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="github.io" target="github-pages">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="github.io" target="gta6">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="github.io" target="infostealer">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="ContagiousInterview" target="short.gy">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="ContagiousInterview" target="s.gy">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ContagiousInterview" target="jsonsilo.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ContagiousInterview" target="tiiny.site">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="ContagiousInterview" target="jsonbin.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ufs.sh" target="base64-loader">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="rmm" target="digitaloceanspaces.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="rmm" target="trycloudflare.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="supabase.co" target="funrat">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="python" target="npoint.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="python" target="azure.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="python" target="netlify.app">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Dropbox" target="dropboxusercontent.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="infostealer" target="cloudflarestorage.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="infostealer" target="tiiny.site">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ssh" target="nip.io">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="ssh" target="trycloudflare.com">
+      <data key="d3">15</data>
+    </edge>
+    <edge source="ssh" target="hf-mirror.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ssh" target="uguu.se">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trycloudflare.com" target="npm">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="trycloudflare.com" target="trycloudflare">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="trycloudflare.com" target="EpsilonStealer">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trycloudflare.com" target="docker">
+      <data key="d3">12</data>
+    </edge>
+    <edge source="trycloudflare.com" target="golang">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trycloudflare.com" target="PureHVC">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trycloudflare.com" target="xmrig">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trycloudflare.com" target="wsh">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="trycloudflare.com" target="crypto">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="trycloudflare.com" target="xmr">
+      <data key="d3">4</data>
+    </edge>
+    <edge source="trycloudflare.com" target="FakeAdobe">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ngrok-free.dev" target="docker">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="docker" target="nip.io">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="docker" target="boxd.sh">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="docker" target="uguu.se">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="npm" target="short.gy">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="npm" target="s.gy">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ovh.net" target="korexnode">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Electron" target="dropboxusercontent.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="golang" target="linktr.ee">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="short.gy" target="VSCode">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="npoint.io" target="pypi">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="s.gy" target="web">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="example.com" target="automated">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="example.com" target="test">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="limewire.com" target="miner">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="limewire.com" target="xmrig">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="miner" target="linktr.ee">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="miner" target="fex.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="miner" target="yandex.ru">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="xmrig" target="linktr.ee">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="xmrig" target="fex.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="xmrig" target="yandex.ru">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="xmrig" target="uguu.se">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="xmrig" target="dpvps.com.au">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="linktr.ee" target="upx">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="pw-1515">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="pw-Nexus">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="aokigahara">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="phishing">
+      <data key="d3">16</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="kitwatch">
+      <data key="d3">13</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="playinkborn.pages.dev">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="unoworldplay.com">
+      <data key="d3">3</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="cinephileo.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="lumeryngame.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="www.dropbox.com">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="dropboxusercontent.com" target="yuligames.pages.dev">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="9hits.com" target="iot">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="surge.sh" target="webshell">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dchost.com" target="nsis">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="mypinata.cloud" target="adb">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="ibb.co" target="carrier">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ibb.co" target="Quasar">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ibb.co" target="steganography">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ibb.co" target="PulsarRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="ibb.co" target="PureRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Quasar" target="pastebin.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="PulsarRAT" target="pastebin.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="pastebin.com" target="deaddrop">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="r2" target="cloudflarestorage.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="frog.tw" target="LxBaseRAT">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="fleetdeck.io" target="abused">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="fleetdeck.io" target="FleetDeck">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="fleetdeck.io" target="RemoteAdmin">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="crypto" target="hf-mirror.com">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="crypto" target="nip.io">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="crypto" target="cloudfront.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="uguu.se" target="MoneroOcean">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="uguu.se" target="Plex2Shell">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="azure.com" target="EtherSnake">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="azure.com" target="EtherRAT">
+      <data key="d3">5</data>
+    </edge>
+    <edge source="nip.io" target="xmr">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="bcebos.com" target="sideload">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="bcebos.com" target="WhatsApp">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="in.net" target="ZigClipper">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="in.net" target="ArechClient">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="secureserver.net" target="Astaroth">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="secureserver.net" target="Guildma">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="huaweicloud.com" target="compromised">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="huaweicloud.com" target="supplychain">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="huaweicloud.com" target="tarball">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="tiiny.site" target="fake-interview">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cloudflarestorage.com" target="cracked-software">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cloudflarestorage.com" target="fake-tradingview">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="cloudflarestorage.com" target="windows">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="sslip.io" target="chrome">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sslip.io" target="extension">
+      <data key="d3">2</data>
+    </edge>
+    <edge source="sslip.io" target="web-exploit">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="fakeapp" target="cloudfront.net">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="dpvps.com.au" target="compromised-site">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="web-exploit" target="dns.army">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="digitaloceanspaces.com" target="docusign">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="filecr.com" target="Unknown Webinject">
+      <data key="d3">1</data>
+    </edge>
+  </graph>
+</graphml>

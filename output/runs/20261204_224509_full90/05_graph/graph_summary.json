@@ -1,0 +1,9 @@
+{
+  "n_esld_nodes": 1250,
+  "n_family_nodes": 774,
+  "n_edges": 3472,
+  "n_components": 73,
+  "largest_component_share_%": 90.2,
+  "abused_share_of_top10_betweenness_%": 100.0,
+  "abused_share_of_all_esld_nodes_%": 7.8
+}

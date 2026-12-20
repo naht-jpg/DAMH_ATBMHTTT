@@ -13,7 +13,7 @@ Các số liệu được tính lại ở mỗi lần chạy (`02_data/quality_r
 |---|---|
 | Khoảng 90% URL dùng **địa chỉ IP** trực tiếp (chủ yếu botnet IoT) | Phân tích theo tên miền chỉ áp dụng cho khoảng 10% URL. Báo coverage riêng. Nhóm IP được phân tích riêng ở RQ4 và geolocation |
 | Cột `threat` gần như toàn `malware_download` | Không trả lời được RQ3 theo mục đích C&C như bài báo → phân loại theo loại dịch vụ |
-| Cửa sổ dữ liệu chỉ khoảng 30 ngày | Thời gian báo cáo bị cắt ngắn; RQ4 dùng phân tích sống còn có kiểm duyệt phải (Kaplan–Meier) |
+| Cửa sổ dữ liệu ngắn (30 ngày ở lần phân tích đầu, 90 ngày ở lần chạy chính thức) | Thời gian báo cáo bị cắt ngắn; RQ4 dùng phân tích sống còn có kiểm duyệt phải (Kaplan–Meier) |
 | **Mất cân bằng mạnh ở mức tên miền**: chỉ khoảng 12% eSLD rơi vào nhóm bị lạm dụng theo luật bài báo | Dùng kiểm định phi tham số; trong tập nhãn, dùng `class_weight="balanced"` và metric theo lớp dương (precision, recall, F1), **không dùng accuracy** |
 | Kết quả nhạy với ngưỡng VirusTotal (35–56 tên miền khi đổi ngưỡng 1–10) | Báo phân tích độ nhạy; đây là động lực của phần cải tiến |
 | Nhiều **tên miền gần giống nhau** (ví dụ khoảng 11 biến thể typosquat của `activated.win`) | Nguy cơ rò rỉ train/test → chia theo nhóm tương tự |
@@ -34,7 +34,7 @@ Các số liệu được tính lại ở mỗi lần chạy (`02_data/quality_r
 **Ranh giới tin cậy (trust boundary):**
 1. Internet → `data/` (dữ liệu bên ngoài, không tin cậy: phân tích cú pháp phòng thủ, đếm dòng lỗi, kiểm tra schema).
 2. `.env` → bộ nhớ tiến trình (bí mật không bao giờ ghi ra đĩa ngoài `.env`).
-3. `output/` → bài nộp (chỉ dữ liệu dẫn xuất, xem `docs/02_du_lieu_va_giay_phep.md`).
+3. `output/` → kho mã nguồn (chỉ cache VirusTotal và kết quả lần chạy dùng cho báo cáo, xem `docs/tai_lap/02_du_lieu_va_giay_phep.md`).
 
 **Quyền riêng tư:** dữ liệu không chứa thông tin cá nhân. Tên tài khoản báo cáo của URLhaus là công khai và chỉ được đếm.
 

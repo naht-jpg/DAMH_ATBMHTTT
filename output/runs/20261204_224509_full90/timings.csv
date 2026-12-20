@@ -1,0 +1,15 @@
+﻿stage,status,wall_s,cpu_s,rss_mb_end,rss_mb_delta
+ingest,ok,9.384,8.688,460.9,277.0
+tranco_vt,ok,2.24,2.094,517.3,56.4
+baseline_rq,ok,2.853,2.703,530.8,13.4
+paper_compare,ok,3.581,3.375,550.8,20.0
+temporal,ok,11.533,10.375,579.4,28.7
+graph,ok,7.884,7.172,565.5,-13.9
+geo,ok,19.871,18.438,572.9,7.4
+model_features,ok,1.005,0.984,573.7,0.8
+model_cv_stratified,ok,165.656,321.328,547.5,-26.2
+model_cv_group,ok,160.233,339.5,78.4,-469.0
+model_ablation,ok,18.684,17.359,98.4,0.1
+model_errors_final,ok,1.64,1.516,118.0,19.6
+model_holdout,ok,58.139,55.266,120.1,2.2
+report,ok,0.024,0.016,120.6,0.3

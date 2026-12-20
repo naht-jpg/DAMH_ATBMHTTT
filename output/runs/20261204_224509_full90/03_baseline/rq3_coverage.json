@@ -1,0 +1,15 @@
+{
+  "coverage_v1": {
+    "eSLD_%": 31.3,
+    "bao_cao_%": 99.8
+  },
+  "coverage_v2": {
+    "eSLD_%": 47.0,
+    "bao_cao_%": 99.9
+  },
+  "coverage_v2_all_eslds_%": 4.3,
+  "threat_%": {
+    "malware_download": 100.0
+  },
+  "has_shortener": false
+}

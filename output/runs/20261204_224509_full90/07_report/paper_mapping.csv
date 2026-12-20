@@ -1,0 +1,10 @@
+﻿RQ,Chỉ số,"Bài báo (CTA, 4 năm)",Đồ án (URLhaus),Đánh giá
+RQ1,Tỷ lệ eSLD bị lạm dụng,2.2%,7.9% (115/1454),Không so trực tiếp số tuyệt đối (nguồn và quy mô khác)
+RQ1,Phần số báo cáo của nhóm bị lạm dụng,33.1%,96.0% (bootstrap 95%: 26.1–98.7%),Khoảng tin cậy chứa số của bài báo
+RQ2,Báo cáo trung vị: bị lạm dụng so với tất cả,3 so với 1,2 so với 1 (Mann-Whitney p = 1.5e-06),Cùng chiều
+RQ2,Chỉ được báo cáo 1 lần,39.7% so với 74.1%,47.0% so với 58.3%,Cùng chiều
+RQ2,Thời gian báo cáo trung vị (ngày),27 so với 1,0.0 so với 0.0,Khác chiều
+RQ3,Mục đích: C&C / tải malware,58.2% / 25.7%,threat của URLhaus: {'malware_download': 100.0},Không so được: URLhaus không ghi C&C; thay bằng loại dịch vụ
+RQ3,Độ bao phủ phân loại loại dịch vụ (nhóm bị lạm dụng),—,"v1: 31.3% eSLD; v2: 47.0% eSLD, 99.9% báo cáo",Phần mở rộng của đồ án
+RQ4,URL còn online: bị lạm dụng so với tên miền khác,19.9% so với 7.0%,87.9% so với 4.4%,Cùng chiều
+RQ4,Còn sống lâu dài,"91,9% so với 60,1% sau ~3 tháng",89.8% so với 7.6% sau 14 ngày (Kaplan–Meier),Không so trực tiếp: mốc thời gian và cách đo khác

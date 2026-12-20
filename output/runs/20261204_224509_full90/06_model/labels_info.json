@@ -1,0 +1,11 @@
+{
+  "rows": 164,
+  "labeled": 124,
+  "positive": 66,
+  "negative": 58,
+  "not_in_data": [
+    "earth.li"
+  ],
+  "used_for_training": 124,
+  "used_positive": 66
+}

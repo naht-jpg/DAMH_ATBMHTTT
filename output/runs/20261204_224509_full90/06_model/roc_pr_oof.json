@@ -1,0 +1,19 @@
+{
+  "Hồi quy logistic": {
+    "roc_auc": 0.9252873563218391,
+    "average_precision": 0.9539499605543826
+  },
+  "Random Forest": {
+    "roc_auc": 0.9777951933124348,
+    "average_precision": 0.9838571010904476
+  },
+  "Gradient Boosting": {
+    "roc_auc": 0.9728317659352143,
+    "average_precision": 0.9800654323944743
+  },
+  "baseline": {
+    "tpr": 0.6515151515151515,
+    "fpr": 0.0,
+    "precision": 1.0
+  }
+}

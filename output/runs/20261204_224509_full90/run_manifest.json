@@ -1,0 +1,130 @@
+{
+  "run_id": "20261204_224509_full90",
+  "finished_at": "2026-12-04 22:52:53",
+  "config_sha256": "9afae95a9626ff18614f2cd26eb30c5cd2ed2fca002d6cdb34f018d76ebca8fc",
+  "inputs_sha256": {
+    "geo_db": {
+      "path": "data\\geo\\dbip-country-lite-2026-10.csv",
+      "sha256": "53864a68fbfef02c27c717d08d431a6d453e9e00e77d9e8da841d382267fca88",
+      "bytes": 31210433
+    },
+    "labels_dev": {
+      "path": "data\\labels\\labels_dev.csv",
+      "sha256": "fb10d00db1a3b98e3c3c15b71b9c8f0e3296baca596c469652fb1db189064f98",
+      "bytes": 18274
+    },
+    "tranco": {
+      "path": "data\\tranco_Q2K34-1m.csv\\top-1m.csv",
+      "sha256": "18687511b52a4aabc99a6f2059f1979871fc21b3a634242a0e662ad7d86a6c9f",
+      "bytes": 22606046
+    },
+    "urlhaus/csv.txt": {
+      "path": "data\\urlhaus_full\\full.csv\\csv.txt",
+      "sha256": "d693d051965d47e0b258101dcfd6a551e7177a272c2936bed4825504ea23b589",
+      "bytes": 45430120
+    },
+    "vt_cache": {
+      "path": "output\\cache\\vt_cache.json",
+      "sha256": "a84d09c77563fdaa125ebbb2fafe096c74bc25523b23932116f1ea859272ac24",
+      "bytes": 545028
+    },
+    "vt_legacy/vt_full.json": {
+      "path": "output\\vt_full.json",
+      "sha256": "1482c3bef31ada7f8ad3e600ac6e39cf39362fc1ac9e7d21ab292f7786fcd69c",
+      "bytes": 136248
+    },
+    "vt_legacy/vt_progress.json": {
+      "path": "output\\vt_progress.json",
+      "sha256": "9f96005ee782e96d60f8bbfa4bda2898ae73f8fa01185cef92898b2eab80fffc",
+      "bytes": 11727
+    }
+  },
+  "outputs": [
+    "02_data\\quality_report.json",
+    "02_data\\schema.json",
+    "03_baseline\\domains_table.csv",
+    "03_baseline\\paper_fig2_weekly_top.csv",
+    "03_baseline\\paper_fig4_abuse_prob.csv",
+    "03_baseline\\paper_share_comparison.csv",
+    "03_baseline\\paper_table2_overlap.csv",
+    "03_baseline\\paper_table2_top_reports.csv",
+    "03_baseline\\paper_table3_top_subdomains.csv",
+    "03_baseline\\robustness_campaign.csv",
+    "03_baseline\\rq1_summary.json",
+    "03_baseline\\rq1_threshold_sensitivity.csv",
+    "03_baseline\\rq2_bootstrap_ci.csv",
+    "03_baseline\\rq2_comparison.csv",
+    "03_baseline\\rq2_mannwhitney.csv",
+    "03_baseline\\rq3_coverage.json",
+    "03_baseline\\rq3_service_categories.csv",
+    "03_baseline\\rq3_unclassified.csv",
+    "03_baseline\\vt_drift.csv",
+    "04_temporal\\daily_counts.csv",
+    "04_temporal\\rq4_logrank.json",
+    "04_temporal\\rq4_survival.csv",
+    "04_temporal\\trend_tests.csv",
+    "05_graph\\centrality_esld.csv",
+    "05_graph\\centrality_family.csv",
+    "05_graph\\centrality_tests.csv",
+    "05_graph\\graph_summary.json",
+    "05_graph\\ip_countries.csv",
+    "05_graph\\map_network.graphml",
+    "06_model\\ablation.csv",
+    "06_model\\apply_all.json",
+    "06_model\\coefficients.csv",
+    "06_model\\cv_paired_tests.csv",
+    "06_model\\cv_pooled_by_repeat.csv",
+    "06_model\\cv_pooled_summary.csv",
+    "06_model\\cv_raw_results.csv",
+    "06_model\\cv_summary.csv",
+    "06_model\\error_analysis.csv",
+    "06_model\\features.csv",
+    "06_model\\holdout_result.json",
+    "06_model\\labels_info.json",
+    "06_model\\predictions_all.csv",
+    "06_model\\similarity_groups.csv",
+    "07_report\\coverage.json",
+    "07_report\\paper_mapping.csv",
+    "07_report\\success_criteria.csv",
+    "config_used.yaml",
+    "figures\\confusion_matrix.png",
+    "figures\\map_network.png",
+    "figures\\map_network_interactive.html",
+    "figures\\model_bars_group.png",
+    "figures\\model_coefficients.png",
+    "figures\\model_comparison_group.png",
+    "figures\\paper_fig2_weekly_top.png",
+    "figures\\paper_fig3_cdf_period.png",
+    "figures\\paper_fig4_heatmap.png",
+    "figures\\paper_share_comparison.png",
+    "figures\\paper_table2_top_reports.png",
+    "figures\\paper_table3_top_subdomains.png",
+    "figures\\rq1_rq2_overview.png",
+    "figures\\rq3_and_trend.png",
+    "figures\\rq4_survival.png",
+    "run.log",
+    "timings.csv"
+  ],
+  "versions": {
+    "python": "3.13.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "networkx": "3.6.1",
+    "matplotlib": "3.11.2",
+    "plotly": "7.1.0",
+    "tldextract": "5.4.0",
+    "requests": "2.34.2",
+    "PyYAML": "6.0.3",
+    "psutil": "7.2.2"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "cpu_count": 12,
+    "ram_gb": 15.6
+  },
+  "counters": {},
+  "timings_total_s": 462.73
+}

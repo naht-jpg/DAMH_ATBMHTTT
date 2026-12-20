@@ -1,0 +1,9 @@
+﻿scheme,model,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std
+stratified,baseline,1.0,0.0,0.6515,0.0,0.789,0.0
+stratified,logreg,0.962,0.0167,0.8364,0.0062,0.8947,0.0076
+stratified,random_forest,0.9391,0.009,0.8871,0.0233,0.9122,0.0132
+stratified,hist_gb,0.9211,0.0205,0.8985,0.0287,0.9094,0.0202
+group,baseline,1.0,0.0,0.6515,0.0,0.789,0.0
+group,logreg,0.9577,0.0158,0.8356,0.0056,0.8924,0.0082
+group,random_forest,0.9448,0.0092,0.8932,0.0248,0.9181,0.0142
+group,hist_gb,0.9242,0.0216,0.8992,0.0172,0.9114,0.0145

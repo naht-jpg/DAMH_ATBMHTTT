@@ -1,0 +1,13 @@
+{
+  "url": "URL độc hại do URLhaus công bố (chuỗi, khóa chính sau loại trùng)",
+  "date_added": "Thời điểm URLhaus ghi nhận (UTC)",
+  "url_status": "online / offline / unknown lúc xuất file",
+  "last_online": "Lần cuối URLhaus thấy URL còn sống (UTC, có thể trống)",
+  "threat": "Loại mối đe dọa (malware_download)",
+  "tags": "Danh sách thẻ (họ malware, định dạng tệp...)",
+  "reporter": "Tài khoản báo cáo",
+  "source_file": "File snapshot/CSV gốc chứa bản ghi được giữ",
+  "host": "Hostname (chữ thường)",
+  "esld": "eSLD trích bằng tldextract (None nếu host là IP)",
+  "kind": "domain / ip / other"
+}

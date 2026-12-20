@@ -53,7 +53,7 @@ Thêm một điểm đồ án tự nhận ra: **ngưỡng VirusTotal cố địn
 
 | Thành phần | Bài báo | Đồ án | Loại |
 |---|---|---|---|
-| Nguồn IOC | CTA (riêng tư) | URLhaus, export CSV 30 ngày (công khai) | **Thay thế** (bắt buộc vì CTA không công khai) |
+| Nguồn IOC | CTA (riêng tư) | URLhaus (công khai): export CSV 30 ngày ở lần phân tích đầu, bản dump 90 ngày ở lần chạy chính thức | **Thay thế** (bắt buộc vì CTA không công khai) |
 | Trích eSLD | tldextract | tldextract, PSL đóng gói sẵn (cố định) | Giữ nguyên |
 | Độ phổ biến | Tranco 22/3/2023 | Tranco Top 1M, ID cố định `Q2K34` (9/2026) | Giữ phương pháp, khác phiên bản |
 | Xác minh | VirusTotal < 4 phát hiện | VirusTotal < 4 phát hiện + phân tích độ nhạy ngưỡng 1–10 | Giữ nguyên + mở rộng |

@@ -1,12 +1,18 @@
 # bí mật
 .env
 *.env
-# dữ liệu gốc và cache (tải lại theo README)
+# dữ liệu tải thêm (không cần để chạy lại); dữ liệu chính, cache VirusTotal và lần chạy dùng cho báo cáo được đưa lên repo
 data/urlhaus_snapshots/
 data/urlhaus_raw/
 data/geo/*.csv
 data/tranco*/
-output/
+output/*
+!output/cache/
+output/cache/*
+!output/cache/vt_cache.json
+!output/runs/
+output/runs/*
+!output/runs/20261204_224509_full90/
 # môi trường
 .venv/
 __pycache__/
@@ -15,6 +21,5 @@ __pycache__/
 .pytest_cache/
 dist/
 
-
-TaiLieu/*
-!TaiLieu/docs/
+# báo cáo, slide nộp riêng; tài liệu tái lập nằm trong docs/tai_lap
+TaiLieu/

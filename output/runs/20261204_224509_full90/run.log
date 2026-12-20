@@ -1,0 +1,34 @@
+2026-12-04 22:45:09 INFO Run 20261204_224509_full90 -> D:\DAMH_ATBMHTTT\output\runs\20261204_224509_full90
+2026-12-04 22:45:09 INFO [ingest] bắt đầu
+2026-12-04 22:45:18 INFO 172022 URL duy nhất, 1454 eSLD, 90.0 ngày; loại 0 bản trùng, 0 dòng lỗi
+2026-12-04 22:45:18 INFO [ingest] ok sau 9.384 s
+2026-12-04 22:45:18 INFO [tranco_vt] bắt đầu
+2026-12-04 22:45:20 INFO VirusTotal: 1454/1454 eSLD có dữ liệu, 1454 có đủ thuộc tính
+2026-12-04 22:45:20 INFO [tranco_vt] ok sau 2.24 s
+2026-12-04 22:45:20 INFO [baseline_rq] bắt đầu
+2026-12-04 22:45:23 INFO RQ1: 115 eSLD bị lạm dụng (7.91%), 96.05% số báo cáo
+2026-12-04 22:45:23 INFO [baseline_rq] ok sau 2.853 s
+2026-12-04 22:45:23 INFO [paper_compare] bắt đầu
+2026-12-04 22:45:27 INFO [paper_compare] ok sau 3.581 s
+2026-12-04 22:45:27 INFO [temporal] bắt đầu
+2026-12-04 22:45:38 INFO [temporal] ok sau 11.533 s
+2026-12-04 22:45:38 INFO [graph] bắt đầu
+2026-12-04 22:45:46 INFO [graph] ok sau 7.884 s
+2026-12-04 22:45:46 INFO [geo] bắt đầu
+2026-12-04 22:46:06 INFO [geo] ok sau 19.871 s
+2026-12-04 22:46:06 INFO [model_features] bắt đầu
+2026-12-04 22:46:07 INFO Tập nhãn: 124 tên miền (66 lớp 1), 112 nhóm tương tự
+2026-12-04 22:46:07 INFO [model_features] ok sau 1.005 s
+2026-12-04 22:46:07 INFO [model_cv_stratified] bắt đầu
+2026-12-04 22:48:53 INFO [model_cv_stratified] ok sau 165.656 s
+2026-12-04 22:48:53 INFO [model_cv_group] bắt đầu
+2026-12-04 22:51:33 INFO [model_cv_group] ok sau 160.233 s
+2026-12-04 22:51:35 INFO [model_ablation] bắt đầu
+2026-12-04 22:51:53 INFO [model_ablation] ok sau 18.684 s
+2026-12-04 22:51:53 INFO [model_errors_final] bắt đầu
+2026-12-04 22:51:55 INFO [model_errors_final] ok sau 1.64 s
+2026-12-04 22:51:55 INFO [model_holdout] bắt đầu
+2026-12-04 22:52:53 INFO [model_holdout] ok sau 58.139 s
+2026-12-04 22:52:53 INFO [report] bắt đầu
+2026-12-04 22:52:53 INFO [report] ok sau 0.024 s
+2026-12-04 22:52:54 INFO Xong. Kết quả trong D:\DAMH_ATBMHTTT\output\runs\20261204_224509_full90

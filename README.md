@@ -8,7 +8,7 @@ Nội dung:
 - **Đánh giá:** CV 5 phần × 20 lần chia theo nhóm, corrected t-test, hiệu chuẩn (ECE/Brier), DCA, tập test giữ riêng theo thời gian chấm một lần, giải thích bằng SHAP.
 - **Ứng dụng:** bản đồ dịch vụ bị lạm dụng – họ malware (tĩnh + tương tác).
 
-Notebook tổng và demo: `notebooks/DT087_final.ipynb`. Toàn bộ hình, sơ đồ và bảng dùng trong báo cáo nằm trong `docs/figures/` và `docs/tables/`, đặt tên theo đúng số hình/bảng trong báo cáo (xem mục 7). Báo cáo Word nộp riêng qua Google Drive của lớp, không lưu trên repo. Các tài liệu trong `TaiLieu/docs/` và notebook trong `notebooks/archive/` ghi lại phần tái lập bài báo, giữ lại để tham khảo.
+Repo chứa đủ mã nguồn, dữ liệu, nhãn, cache VirusTotal và kết quả của lần chạy dùng cho báo cáo (`20261204_224509_full90`), nên có thể **xem lại hoặc chạy lại toàn bộ đề tài mà không cần khóa API**. Notebook tổng và demo: `notebooks/DT087_final.ipynb`. Hình, sơ đồ và bảng của báo cáo nằm trong `docs/figures/` và `docs/tables/`, đặt tên theo đúng số trong báo cáo (xem mục 7). Tài liệu tái lập bài báo (phiếu tái lập, dữ liệu và giấy phép, threat model, ma trận thí nghiệm) nằm trong `docs/tai_lap/`; notebook cũ trong `notebooks/archive/` giữ lại để tham khảo.
 
 > **An toàn:** dự án chỉ dùng metadata công khai. Không truy cập, tải hay phân giải DNS bất kỳ URL hoặc tên miền độc hại nào. Không chạy mẫu malware. Không quét hay tấn công mục tiêu thật.
 
@@ -34,17 +34,17 @@ DT087/
 ├── tests/                   # pytest + bộ dữ liệu giả (tests/fixtures)
 ├── docs/
 │   ├── figures/             # hình, sơ đồ của báo cáo (Hinh_x.y_*.png, SoDo_x.y_*.png)
-│   └── tables/              # bảng của báo cáo dạng CSV (Bang_x.y.csv)
-├── TaiLieu/docs/            # phiếu tái lập, dữ liệu và giấy phép, threat model, ma trận thí nghiệm
-├── data/                    # dữ liệu gốc (KHÔNG nộp, trừ data/labels)
-│   ├── urlhaus_snapshots/   # snapshot JSON cũ
-│   ├── urlhaus_raw/         # file CSV gốc tải mới
-│   ├── tranco_Q2K34-1m.csv/top-1m.csv
-│   ├── labels/              # labels_dev.csv, labels_holdout.csv
-│   └── geo/                 # (tùy chọn) dbip-country-lite.csv
+│   ├── tables/              # bảng của báo cáo dạng CSV (Bang_x.y.csv)
+│   └── tai_lap/             # phiếu tái lập, dữ liệu và giấy phép, threat model, ma trận thí nghiệm
+├── data/
+│   ├── urlhaus_full/full.csv/csv.txt   # bản dump URLhaus (tải ngày 01/12/2026), dữ liệu đầu vào chính
+│   ├── tranco_Q2K34-1m.csv.zip         # danh sách Tranco Top 1M (ID Q2K34), cần giải nén trước khi chạy
+│   ├── labels/              # labels_dev.csv (124 tên miền), labels_holdout.csv (60 tên miền)
+│   └── geo/                 # (tùy chọn, không kèm) dbip-country-lite.csv
 └── output/
-    ├── cache/vt_cache.json  # cache VirusTotal hợp nhất
-    └── runs/<run_id>/       # MỖI lần chạy một thư mục: kết quả, hình, log, timings, manifest
+    ├── cache/vt_cache.json  # kết quả tra VirusTotal của 1.454 tên miền (dùng thay cho gọi API)
+    └── runs/
+        └── 20261204_224509_full90/   # lần chạy dùng cho báo cáo: kết quả, hình, log, manifest
 ```
 
 ## 2. Cài đặt (Windows / macOS / Linux, Python ≥ 3.11)
@@ -57,20 +57,25 @@ pip install -r requirements.txt     # hoặc: pip install -r requirements-lock.t
 pip freeze > requirements-lock.txt  # khóa lại đúng môi trường của máy bạn
 ```
 
-Chép `.env.example` thành `.env` rồi điền `URLHAUS_AUTH_KEY` (đăng ký tại auth.abuse.ch) và `VT_API_KEY` (tài khoản VirusTotal). Chỉ cần khóa khi muốn tải dữ liệu mới.
+Giải nén danh sách Tranco vào đúng đường dẫn mà `config.yaml` đọc:
 
-### Dùng lại dữ liệu đã tải trước đó (không phải gọi lại API)
+```bash
+# Windows (PowerShell)
+Expand-Archive data/tranco_Q2K34-1m.csv.zip -DestinationPath data/tranco_Q2K34-1m.csv
+# macOS/Linux
+unzip data/tranco_Q2K34-1m.csv.zip -d data/tranco_Q2K34-1m.csv
+```
 
-Chép từ thư mục dự án cũ sang dự án mới, **giữ nguyên tên**:
-
-| File cũ | Chép vào |
-|---|---|
-| `data/urlhaus_snapshots/snapshot_*.json` | `data/urlhaus_snapshots/` |
-| `data/tranco_Q2K34-1m.csv/top-1m.csv` | cùng đường dẫn |
-| `output/vt_full.json`, `output/vt_progress.json` | `output/` (lần chạy đầu tự gộp vào `output/cache/vt_cache.json`) |
-| `output/analysis/labels.csv` | `data/labels/labels_dev.csv` (hoặc để ở chỗ cũ, pipeline tự chép) |
+Sau bước này có `data/tranco_Q2K34-1m.csv/top-1m.csv`. **Không cần khóa API**: dữ liệu URLhaus và kết quả VirusTotal đã có sẵn trong repo, và mặc định `config.yaml` không gọi API (`flags.fetch_urlhaus` và `flags.query_vt` đều là `false`). Chỉ khi muốn tải dữ liệu mới mới cần chép `.env.example` thành `.env` và điền `URLHAUS_AUTH_KEY`, `VT_API_KEY`.
 
 ## 3. Chạy
+
+Có hai cách, tùy mục đích:
+
+1. **Xem lại kết quả trong báo cáo** (nhanh, vài phút): mở `notebooks/DT087_final.ipynb`, giữ `RUN_ID = "20261204_224509_full90"` rồi chọn *Run All*. Notebook đọc kết quả của lần chạy dùng cho báo cáo có sẵn trong `output/runs/`, vẽ lại bảng, hình, bản đồ và chạy demo.
+2. **Chạy lại toàn bộ từ dữ liệu gốc:** `python scripts/run_all.py`. Pipeline đọc dữ liệu trong `data/` và cache VirusTotal, tạo một thư mục kết quả mới `output/runs/<run_id>/` để đối chiếu với `20261204_224509_full90` (các file CSV trong `03_baseline/`, `06_model/`, `07_report/`). Đã thử chạy lại trên máy sạch chỉ với nội dung repo (khoảng 2 phút): dữ liệu và các bảng phân tích (1.454 eSLD, 115 dịch vụ bị lạm dụng, hệ số mô hình, kết quả trên tập giữ riêng) trùng khớp; trung bình kiểm định chéo có thể lệch khoảng 0,01 F1 nếu phiên bản thư viện khác (trên Windows có thể dùng `requirements-lock.txt` để có đúng phiên bản đã chạy). Khi chạy lại, pipeline sẽ cảnh báo tập giữ riêng *đã từng được đánh giá*: đây là cơ chế chống "chấm nhiều lần", vì tập này đã được đánh giá một lần cho báo cáo.
+
+Chi tiết:
 
 - **Dòng lệnh:** `python scripts/run_all.py` (thêm `--tag ten` để đặt tên cho lần chạy). Sau bước mô hình, script **tự chạy** ba script vẽ hình bổ sung bên dưới (tắt bằng `--no-figures`); muốn chạy riêng cho một lần chạy có sẵn:
   ```bash
@@ -81,7 +86,7 @@ Chép từ thư mục dự án cũ sang dự án mới, **giữ nguyên tên**:
 - **Notebook (dùng khi demo):** mở `notebooks/DT087_final.ipynb`, kiểm tra `RUN_ID` rồi chọn *Run All*. Phần A–C đọc kết quả lần chạy chính thức (`20261204_224509_full90`); **Phần D** huấn luyện lại mô hình và phân loại tên miền trong `TEN_MIEN`. Không gọi API.
 - **Demo dòng lệnh (dự phòng):** `python scripts/demo_predict.py output/runs/<run_id> bore.pub file.garden` (thêm `--holdout` hoặc `--top 10`).
 - **Test:** `python -m pytest -m "not slow"` (vài giây, các unit/negative test) hoặc `python -m pytest` (thêm các test tích hợp chạy toàn bộ pipeline và các script demo/vẽ hình, vài phút). Không cần mạng, dùng dữ liệu giả.
-- **Tải dữ liệu mới:** đặt `flags.fetch_urlhaus: true` (và `flags.query_vt: true` nếu cần tra tên miền mới), chạy một lần, rồi đặt lại `false`.
+- **Tải dữ liệu mới (không cần khi chấm):** đặt `flags.fetch_urlhaus: true` (và `flags.query_vt: true` nếu cần tra tên miền mới), chạy một lần, rồi đặt lại `false`.
 
 Kết quả của mỗi lần chạy nằm ở `output/runs/<run_id>/`:
 
@@ -103,13 +108,11 @@ Kết quả của mỗi lần chạy nằm ở `output/runs/<run_id>/`:
 3. Chạy lại pipeline **một lần**. Kết quả ở `06_model/holdout_result.json`, nhật ký ở `data/labels/holdout_evaluation_log.json`.
 4. Không chỉnh mô hình sau khi xem holdout. Nếu có chỉnh, pipeline sẽ cảnh báo và báo cáo phải ghi rõ.
 
-## 5. Trước khi nộp
+## 5. Kiểm tra trước khi đưa lên GitHub
 
 ```bash
 python -m pytest
-python scripts/check_secrets.py
-python scripts/package_submission.py     # tạo dist/DT087_TranMinhNhat_1150080068.zip (mã nguồn, notebook, nhãn,
-                                         # báo cáo, slide và kết quả lần chạy chính thức 20261204_224509_full90)
+python scripts/check_secrets.py    # quét khóa API, token trong các tệp sắp đưa lên
 ```
 
 ## 6. Trích dẫn nguồn dữ liệu

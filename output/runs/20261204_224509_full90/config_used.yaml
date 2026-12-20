@@ -1,0 +1,62 @@
+project: DT087
+paths:
+  snapshots_dir: data/urlhaus_snapshots
+  raw_csv_dir: data/urlhaus_raw
+  full_dump_dir: data/urlhaus_full
+  tranco_csv: data/tranco_Q2K34-1m.csv/top-1m.csv
+  tranco_list_id: Q2K34
+  vt_cache: output/cache/vt_cache.json
+  vt_legacy:
+  - output/vt_full.json
+  - output/vt_progress.json
+  labels_dev: data/labels/labels_dev.csv
+  labels_dev_legacy: output/analysis/labels.csv
+  labels_holdout: data/labels/labels_holdout.csv
+  geo_db: data/geo/dbip-country-lite-2026-10.csv
+  runs_dir: output/runs
+data:
+  mode: full90
+  window_days: 90
+flags:
+  fetch_urlhaus: false
+  query_vt: false
+analysis:
+  abuse_threshold: 4
+  sensitivity:
+  - 1
+  - 2
+  - 4
+  - 6
+  - 10
+  bootstrap_seeds:
+  - 0
+  - 1
+  - 2
+  n_boot: 2000
+  trim_partial_days: true
+  campaign_eslds:
+  - githubusercontent.com
+  - github.com
+graph:
+  max_families: 30
+  map_labels: 30
+  layout_seed: 42
+virustotal:
+  sleep_seconds: 16
+  daily_limit: 480
+  timeout: 20
+model:
+  primary: logreg
+  candidates:
+  - logreg
+  - random_forest
+  - hist_gb
+  rf_trees: 300
+  n_splits: 5
+  n_repeats: 20
+  cv_seed: 42
+  group_similarity: 0.8
+  min_precision: 0.9
+  holdout_size: 60
+  holdout_seed: 2026
+  holdout_new_since: '2026-10-02 16:14:00'

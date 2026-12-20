@@ -3,7 +3,6 @@
     python scripts/run_all.py                      # dùng config.yaml ở thư mục gốc
     python scripts/run_all.py --config other.yaml --tag thu_nghiem
     python scripts/run_all.py --stages ingest tranco_vt baseline_rq
-    python scripts/run_all.py --mode midterm                 # chạy lại đúng bộ dữ liệu giữa kỳ
     python scripts/run_all.py --stages ingest tranco_vt --query-vt   # tra thêm VirusTotal (tối đa daily_limit/lần)
     python scripts/run_all.py --no-figures                   # bỏ qua bước vẽ hình bổ sung cho báo cáo/slide
 

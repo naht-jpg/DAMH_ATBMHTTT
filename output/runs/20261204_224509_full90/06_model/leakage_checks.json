@@ -1,0 +1,25 @@
+{
+  "n_dev": 124,
+  "n_holdout_labeled": 49,
+  "cv_group_test_domains_with_similar_in_train": {
+    "total": 0,
+    "folds": 100
+  },
+  "cv_stratified_test_domains_with_similar_in_train": {
+    "total": 284,
+    "folds": 100,
+    "mean_per_fold": 2.84
+  },
+  "holdout_dev_exact_overlap": [],
+  "holdout_nearest_similarity": {
+    "max": 1.0,
+    "median": 0.5,
+    "n_ge_threshold": 4,
+    "threshold": 0.8
+  },
+  "holdout_first_seen_min": "2026-10-05 06:23:14+00:00",
+  "holdout_since": "2026-10-02 16:14:00+00:00",
+  "holdout_all_after_since": true,
+  "dev_first_seen_max": "2026-10-02 06:48:14+00:00",
+  "coef_max_abs_diff_vs_run": 3.6914915568786455e-15
+}

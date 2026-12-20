@@ -1,0 +1,19 @@
+{
+  "n_urls": 172022,
+  "n_eslds": 1454,
+  "n_in_tranco": 155,
+  "n_vt_has": 1454,
+  "n_abused": 115,
+  "abused_share_eslds_%": 7.91,
+  "abused_share_reports_%": 96.05,
+  "url_group_%": {
+    "bi_lam_dung": 71.68,
+    "ip": 25.37,
+    "ten_mien_khac": 2.95
+  },
+  "group_counts": {
+    "ngoai_Tranco": 1299,
+    "bi_lam_dung": 115,
+    "doc_hai_tren_VT": 40
+  }
+}

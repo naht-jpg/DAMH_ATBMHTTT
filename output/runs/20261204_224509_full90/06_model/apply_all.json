@@ -1,0 +1,16 @@
+{
+  "n_domains": 1454,
+  "baseline_positive": 115,
+  "model_positive": 265,
+  "model_positive_outside_tranco": 124,
+  "confusion_matrix_oof_group": [
+    [
+      55,
+      3
+    ],
+    [
+      11,
+      55
+    ]
+  ]
+}
